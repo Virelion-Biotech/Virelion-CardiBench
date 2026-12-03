@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:59:10.349852+00:00",
+  "generated_at": "2026-12-03T05:10:56.698969+00:00",
   "links": [],
   "records": [
     {
@@ -3134,6 +3134,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Dataset for: Transfer learning from an equivariant graph neural network foundation model for hydrogen adsorption energy prediction and electrocatalyst screening",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24769229"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24769229"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24769229"
+        ]
+      },
+      "observation_ids": [
+        "obs-37276902e10c0218d2b7"
+      ],
+      "record_id": "cbx-06f5d8716f0b477b",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "High-rate GNSS observations under controlled excitations",
       "evidence_state": "observed",
       "identifiers": {
@@ -4810,6 +4836,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Sampling Effort Data",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24769319"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24769319"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24769319"
+        ]
+      },
+      "observation_ids": [
+        "obs-4c0cba622c490665b05a"
+      ],
+      "record_id": "cbx-0ad117b77d99ecbb",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Firing Without Wiring: How REM-like Sleep Reactivation Rebalances Excitation and Inhibition to Orthogonalize Memories",
       "evidence_state": "observed",
       "identifiers": {
@@ -6434,6 +6486,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "NORDIC ICD (Cardioverter Defibrillator Implantation) Trial",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT01282918"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT01282918"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT01282918"
+        ]
+      },
+      "observation_ids": [
+        "obs-67b7509c3ae42ea97ea1"
+      ],
+      "record_id": "cbx-0da60fcfefe563a5",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "ECG foundation models for cardiovascular screening in a cohort of young competitive athletes",
       "evidence_state": "observed",
       "identifiers": {
@@ -7887,6 +7965,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "ST-T Segment Changes in Emergency Physicians While on Duty",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT04003883"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT04003883"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT04003883"
+        ]
+      },
+      "observation_ids": [
+        "obs-9af2ecdc1c845ecb726c"
+      ],
+      "record_id": "cbx-10977f1d11a79b17",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "u_Map",
       "evidence_state": "observed",
       "identifiers": {
@@ -9261,6 +9365,32 @@
       "record_type": "publication",
       "sources": [
         "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Development and Internal Validation of a Nomogram for Early Postoperative Prediction of Pain Catastrophizing After Inpatient Benign Anorectal Surgery: A Single-Center Prospective Cohort Study",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.2147/jpr.s652102"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.2147/jpr.s652102"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7127040456"
+        ]
+      },
+      "observation_ids": [
+        "obs-6ab9601a5f05cef10908"
+      ],
+      "record_id": "cbx-133c7133fb48177b",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
@@ -13948,6 +14078,33 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Sympathetic denervation and reduced repolarization heterogeneity underlie the antiarrhythmic effects of cardiac radiotherapy",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE342880",
+        "geo": "GSE342880"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE342880"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE342880"
+        ]
+      },
+      "observation_ids": [
+        "obs-cf3975079376a9a43eeb"
+      ],
+      "record_id": "cbx-1d76d97e32907b92",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "UniWave-2: A Hybrid Model for Nucleic Acid Waveform Feature Extraction Enhanced by Fourier and Wavelet Transforms",
       "evidence_state": "observed",
       "identifiers": {
@@ -14127,6 +14284,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Effects of Inspiratory Muscle Training on Parkinson's Disease",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT06912997"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT06912997"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT06912997"
+        ]
+      },
+      "observation_ids": [
+        "obs-aeb1364bf9272ab411a4"
+      ],
+      "record_id": "cbx-1deb5b7047083670",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -15520,6 +15703,32 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Acquired Methemoglobinemia Observational Registry",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT03542760"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT03542760"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT03542760"
+        ]
+      },
+      "observation_ids": [
+        "obs-9e1bfe1abab8d2394d26"
+      ],
+      "record_id": "cbx-20c14997a029a762",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -19437,6 +19646,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Learning complex temporal dependencies via local synaptic plasticity",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.07.09.737423"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.07.09.737423"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.07.09.737423:2"
+        ]
+      },
+      "observation_ids": [
+        "obs-296b72d68254a4c82221"
+      ],
+      "record_id": "cbx-2a0919ad36c947eb",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Syria: production of marble, gypsum, volcanic tuff and other construction minerals, 2007-2021 (USGS)",
       "evidence_state": "observed",
       "identifiers": {
@@ -23333,6 +23568,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Colchis Archaeological Site AI Detection \u2014 Trained Deep Learning Models",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24766636"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24766636"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24766636"
+        ]
+      },
+      "observation_ids": [
+        "obs-a7494be57416056f6ce1"
+      ],
+      "record_id": "cbx-32504206fcb63329",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Yield structure of spelt varieties (1000-grain weight, grain weight per spike and per plant) under foliar potassium humate fertilization and growth stimulant application (Forest-Steppe of Ukraine)",
       "evidence_state": "observed",
       "identifiers": {
@@ -24221,6 +24482,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Potassium Flux in Hemodialysis Patients",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT04287010"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT04287010"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT04287010"
+        ]
+      },
+      "observation_ids": [
+        "obs-f6817144fa7cee8963b2"
+      ],
+      "record_id": "cbx-348adc39cb01304c",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -25932,6 +26219,32 @@
       ],
       "record_id": "cbx-37cf7c61d68a90a5",
       "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "ReqKG Guard",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24768418"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24768418"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24768418"
+        ]
+      },
+      "observation_ids": [
+        "obs-550efbf1dd7a11156b34"
+      ],
+      "record_id": "cbx-37dc51dc75c21c6d",
+      "record_type": "other",
       "sources": [
         "zenodo"
       ]
@@ -27939,6 +28252,85 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Set Volume of Optimal Resistance Exercise to Generate Hypotension",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT03957746"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT03957746"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT03957746"
+        ]
+      },
+      "observation_ids": [
+        "obs-128d6029d9dab382737d"
+      ],
+      "record_id": "cbx-3bbc7addb76fe477",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Cardiac Benefits of Urolithin A (UA) via Mitophagy-mediated Mitochondrial Health Improvement in Heart Failure with Preserved Ejection Fraction (HFpEF)",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE311995",
+        "geo": "GSE311995"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE311995"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE311995"
+        ]
+      },
+      "observation_ids": [
+        "obs-3b6e62bac21326210e14"
+      ],
+      "record_id": "cbx-3bc166ffb68045b9",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "The Cardiovascular Impact of Hot Flushes",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT05251324"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT05251324"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT05251324"
+        ]
+      },
+      "observation_ids": [
+        "obs-3d8e8faf9e8b968198f8"
+      ],
+      "record_id": "cbx-3bcf11d449c1b157",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -30121,6 +30513,69 @@
       ]
     },
     {
+      "aliases": [
+        "NextSeq 2000 paired end sequencing"
+      ],
+      "canonical_name": "NextSeq 2000 sequencing",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJEB127893"
+      },
+      "metadata": {
+        "identifier_conflicts": {
+          "sra_uid": [
+            "48140945",
+            "48142315",
+            "48142713",
+            "48145038",
+            "48145798",
+            "48153446",
+            "48154057",
+            "48156856",
+            "48157443",
+            "48158618",
+            "48160189"
+          ]
+        },
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJEB127893"
+        },
+        "observation_count": 11,
+        "source_record_ids": [
+          "sra:48140945",
+          "sra:48142315",
+          "sra:48142713",
+          "sra:48145038",
+          "sra:48145798",
+          "sra:48153446",
+          "sra:48154057",
+          "sra:48156856",
+          "sra:48157443",
+          "sra:48158618",
+          "sra:48160189"
+        ]
+      },
+      "observation_ids": [
+        "obs-29736255997f4d869d1f",
+        "obs-30beb938a07946c54e2f",
+        "obs-34af0242c1b1818ae586",
+        "obs-4c90500a876895c2e075",
+        "obs-62e235cb3e6a9b7758ba",
+        "obs-85ffa0b814e77c4ae628",
+        "obs-9143b3295ed5568dd36b",
+        "obs-93379a8dc8767fdc3c6f",
+        "obs-ae0d7adca6ceaaa4a606",
+        "obs-f0186be5f57153586532",
+        "obs-fd91b41f794aaae4388a"
+      ],
+      "record_id": "cbx-40c05f5e789fc83c",
+      "record_type": "dataset",
+      "sources": [
+        "sra"
+      ]
+    },
+    {
       "aliases": [],
       "canonical_name": "Separating biomarker association from incremental EHR value: a reproducible LAR and troponin benchmark in older high-acuity patients",
       "evidence_state": "observed",
@@ -30618,7 +31073,7 @@
     },
     {
       "aliases": [],
-      "canonical_name": "Amplicon sequencing of Mus musculus: LBC2-treated female BALB/c mouse tissue, high-dose group",
+      "canonical_name": "Amplicon sequencing of Mus musculus: LBC2-treated female BALB/c mouse tissue, low-dose group",
       "evidence_state": "observed",
       "identifiers": {
         "bioproject": "PRJNA1570434",
@@ -30850,6 +31305,33 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Gene expression profile at single cell level of Oligodendrocyte precursor cells (OPCs) from the dorsal embryonic forebrain at E16.5 and P5",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE225625",
+        "geo": "GSE225625"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE225625"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE225625"
+        ]
+      },
+      "observation_ids": [
+        "obs-e828754f9297cb405250"
+      ],
+      "record_id": "cbx-42543a1cb12db761",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
       ]
     },
     {
@@ -31477,6 +31959,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "A medial entorhinal connectome reveals compartmentalized microcircuit architecture",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.10.28.762527"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.10.28.762527"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.10.28.762527:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-7b17a1671ad9fe4431b2"
+      ],
+      "record_id": "cbx-4423aa63c7d393ac",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
       ]
     },
     {
@@ -34275,6 +34783,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Dissociable norepinephrine and dopamine representations during strategic decision-making and reward learning",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.10.31.763226"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.10.31.763226"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.10.31.763226:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-b6a190f6e46ae9d8d2a6"
+      ],
+      "record_id": "cbx-499ca927825eaf76",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "MICROROBOTIC SWARM MANUFACTURING AT THE LIMIT F061\u2013F065 \u00b7 STARLI \u00b7 White Rainbow Era \u00b7 Research Working Edition v1.0 Prospective nonclinical research essence \u00b7 The forty-family organoid and organ-chip civilization  A swarm of small robots moving beautifully is not the same as a group of machines manufacturing anything useful. That difference sounds obvious until an experiment presents a harmonious video: many agents turn together, a scaffold gradually becomes populated, and the final frame resembles the planned pattern. The resulting images can be visually compelling even when the agents were never making independent decisions. A single external magnetic field might explain the apparent consensus. The assembly might succeed only when the task queue is uncomplicated. One robot might have been lost between camera frames, or a defective component quietly discarded. The challenge of Family 13 is to design a scientific framework in which these counterexamples do not disappear behind a good-looking animation.  The proposed research joins self-organized arrangement, distributed manufacturing assignment, asynchronous communication, resilience under robot failure, and full-cost effectiveness. These subjects are coupled, yet they are not interchangeable. An alignment metric is dimensionless; accepted manufacturing tasks per robot-hour carry an inverse-time unit; coordination delay is measured in seconds; resilience is defined against a baseline and reported as a percentage; and cost must be computed per independently function-qualified output rather than per movement. A system can achieve a high order parameter while performing fewer tasks; it can tolerate packet loss yet consume more energy; it can retain throughput after a failure but leave an unrecovered micro-object in a sensitive region. A legitimate integration requires separate acceptance conditions for every pathway.  The mother blueprint fixes the five official topics F061\u2013F065 and provides a circular heading-order relation as a common candidate point of departure. We preserve that relation as source lineage but do not pretend it is a universal equation for task economics or failure recovery. The additional candidate formulas in the full research monograph are proposed engineering constructions: an accepted-task denominator, task conservation equations, latency and command age, recovered throughput, and audited full cost. Their mathematical form makes assumptions testable, not true by decree. The accompanying forty-two three-dimensional curves use declared synthetic inputs and can be reconstructed from CSV files and Python code. Such reproducibility checks numerical honesty only; it never amounts to an in-vitro demonstration or a functional organ result.  This distinction is inherited from the supplied STARLI F18 organ-chip research mother: geometric accuracy is not physiological function. A well-built microassembly can fail a material, contamination, electrical or metabolic assay; an impeccably coordinated robot swarm can still be the worse instrument for building it. For Family 13, the minimum proving ground is a recoverable, nonliving five-agent microswarm with independently timed video, traceable field strength, a fully enumerated task ledger and a physical human-operated stop. Only after nonliving mechanisms survive matched controls should a separately authorized experiment even be considered. No calculation here licenses implantation, in-vivo action, clinical treatment or autonomous interaction with a human.  F061  |  SELF-ORGANIZED ARRANGEMENT OF MICROROBOT SWARMS AT THE LIMIT  Order begins as a question of attribution. Let each tracked robot have a heading angle and compute the magnitude of the mean complex unit vector. The result approaches one when headings agree, but that mathematical agreement has more than one possible cause. It may be the desired effect of local neighbor interactions. It may instead be external-field entrainment, an unrecorded leader or a video-analysis convention that systematically excludes difficult trajectories. A sophisticated swarm cannot be certified by one circular average. Alongside its order parameter it must report robot count, three-dimensional separation, contact events, excluded frames and field-drive exposure.  The most decisive experiment is not to push coupling gain upward until the curves look smooth. It is to disconnect peer information while preserving the magnetic field, illumination, container geometry and full run duration. If the group remains equally ordered, a local-coordination hypothesis has lost its most specific evidence. A second contrast reverses the externally applied field phase without disclosing the change to the controller. This challenges whether the method can distinguish learned peer adaptation from synchronization imposed by the apparatus. Both tests deserve blinded independent pose reconstruction.  The first boundary experiment studies orientation order versus hidden common magnetic alignment, inter-agent spacing at the repulsion threshold and local-neighbor sensing radius and sight occlusion. These are related but distinguishable causes in swarm self-organization. If the investigator changes two of them at once, no useful causal attribution is possible. Each should instead be varied while holding the observation budget, robot population, physical authority and accepted-output rule fixed. One experiment deliberately introduces orientation order versus hidden common magnetic alignment while a second performs a blinded challenge involving inter-agent spacing at the repulsion threshold; the third withholds information about local-neighbor sensing radius and sight occlusion until the controller has committed to a prediction. The reference readout is swarm order parameter [1], observed with independently calibrated dual-view video trajectories, independently logged external field and a blinded order-parameter calculation. The strongest available explanation may still be a common magnetic field can align agents without inter-agent decisions; exclusion of lost agents artificially inflates the order statistic. The resulting counterexample is valuable even if the robot motion appears smooth. Every failed unit and every absent robot stays in the raw evidence inventory.  Finally the transfer laboratory confronts time to reach an ordered lattice, blind external-field phase inversion and cross-lab self-organization under unseen geometry. These are related but distinguishable causes in swarm self-organization. If the investigator changes two of them at once, no useful causal attribution is possible. Each should instead be varied while holding the observation budget, robot population, physical authority and accepted-output rule fixed. One experiment deliberately introduces time to reach an ordered lattice while a second performs a blinded challenge involving blind external-field phase inversion; the third withholds information about cross-lab self-organization under unseen geometry until the controller has committed to a prediction. The reference readout is swarm order parameter [1], observed with independently calibrated dual-view video trajectories, independently logged external field and a blinded order-parameter calculation. The strongest available explanation may still be a common magnetic field can align agents without inter-agent decisions; exclusion of lost agents artificially inflates the order statistic. A future laboratory should be able to reproduce this precise disagreement without the original authors. Every failed unit and every absent robot stays in the raw evidence inventory.  The minimum candidate for F061 is recoverable five-agent nonliving microswarm assembly stage with independent camera tracking, timestamped message logs and a physical stop. It is deliberately recoverable and nonliving. Its claim is narrow: locally coordinated agents can reach a higher independently measured spatial/heading order without hidden common-field centralization or selective failure removal. Test that statement against single-robot or centrally scheduled controller under identical work, imaging, material and total energy budgets, under the same sample and resource budget, and require the independent observer to recover the raw endpoint without consulting the controller. The conditions for refusal are equally explicit: halt when untracked agents exceed the permitted fraction, common-field sham matches the proposed effect, or pairwise separation breaches the collision bound. Once such a condition is met, a sophisticated algorithm has no authority to continue a forbidden physical action or to replace an invalid observation with its own simulation.  F062  |  DISTRIBUTED TASK ALLOCATION FOR MICROROBOTIC MANUFACTURING AT THE LIMIT  Distributed task allocation presents a different sort of illusion. Several robots may work at once, but the amount of meaningful manufacturing accomplished is not determined by how many commands they receive. Jobs can remain incomplete, two agents can claim the same payload, and a failed placement can be counted as success by software whose error state was never observed externally. The family therefore defines a qualified, independently accepted task as the numerator and complete active robot-hours as the denominator. Unproductive searching, waiting, retrying and emergency recovery contribute to the cost of coordination.  One strong rival is a centralized scheduler that is actually optimized instead of intentionally underperforming. Under equal job difficulty, observation time, power, agent count and material supply, the distributed method has to earn its complexity. Task allocation should remain correct during bursts of incoming work, dependency constraints, heterogeneous robot capabilities, stale ownership messages and unexpected failure. A correct local decision can still worsen global manufacturing if it blocks the shared workstation or commits a scarce agent to an inappropriate assembly job.  The first boundary experiment studies bid conflict under two identical assignment requests, heterogeneous robot speeds and capability matching and workload burst and queue formation. These are related but distinguishable causes in distributed task allocation. If the investigator changes two of them at once, no useful causal attribution is possible. Each should instead be varied while holding the observation budget, robot population, physical authority and accepted-output rule fixed. One experiment deliberately introduces bid conflict under two identical assignment requests while a second performs a blinded challenge involving heterogeneous robot speeds and capability matching; the third withholds information about workload burst and queue formation until the controller has committed to a prediction. The reference readout is successful tasks per robot-hour [h^-1], observed with external completion-camera verification and signed per-agent action timestamps including every abandoned task. The strongest available explanation may still be task difficulty imbalance, omitted failures, offline central assistance and excessive robot idle time can create illusory throughput gains. The resulting counterexample is valuable even if the robot motion appears smooth. Every failed unit and every absent robot stays in the raw evidence inventory.  Finally the transfer laboratory confronts silent central coordinator hidden in distributed code, independent task acceptance versus motion completion and transfer to a new task-size distribution. These are related but distinguishable causes in distributed task allocation. If the investigator changes two of them at once, no useful causal attribution is possible. Each should instead be varied while holding the observation budget, robot population, physical authority and accepted-output rule fixed. One experiment deliberately introduces silent central coordinator hidden in distributed code while a second performs a blinded challenge involving independent task acceptance versus motion completion; the third withholds information about transfer to a new task-size distribution until the controller has committed to a prediction. The reference readout is successful tasks per robot-hour [h^-1], observed with external completion-camera verification and signed per-agent action timestamps including every abandoned task. The strongest available explanation may still be task difficulty imbalance, omitted failures, offline central assistance and excessive robot idle time can create illusory throughput gains. A future laboratory should be able to reproduce this precise disagreement without the original authors. Every failed unit and every absent robot stays in the raw evidence inventory.  The minimum candidate for F062 is recoverable five-agent nonliving microswarm assembly stage with independent camera tracking, timestamped message logs and a physical stop. It is deliberately recoverable and nonliving. Its claim is narrow: distributed bids and local decisions increase completed verified assembly tasks per active robot-hour relative to a tuned central scheduler. Test that statement against single-robot or centrally scheduled controller under identical work, imaging, material and total energy budgets, under the same sample and resource budget, and require the independent observer to recover the raw endpoint without consulting the controller. The conditions for refusal are equally explicit: halt if a task becomes unowned, message provenance fails, task deadlines are silently altered, or the independent completion witness disagrees. Once such a condition is met, a sophisticated algorithm has no authority to continue a forbidden physical action or to replace an invalid observation with its own simulation.  F063  |  COMMUNICATION LATENCY IN COOPERATIVE SWARM ASSEMBLY AT THE LIMIT  Communication latency becomes a physical problem when one robot begins moving on information that was true several hundred milliseconds ago. The message may have been generated, queued, transmitted, acknowledged and interpreted before the payload ever moved. The timestamps stored by the controller can agree perfectly while disagreeing with an independent camera. The observed time penalty must therefore come from the physical completion event, not from the first software acknowledgment. A packet deadline needs a definition tied to a hazardous or irreversible mechanical action.  This flagship deliberately treats tail events as primary evidence. Low average message delay is insufficient if occasional bursts of loss push robot commands past their permitted age. Interference near field generators, retransmission storms, clock skew, packet batching, stale destination reservations and contention in a narrow channel must be challenged separately. The strong baseline is not merely a protocol with longer cables; it is an appropriately tuned alternative with the same total radio, actuation and observation budget.  The first boundary experiment studies packet delay distribution versus mean delay, out-of-order reservations at a shared destination and loss bursts versus independent packet erasures. These are related but distinguishable causes in swarm communication latency. If the investigator changes two of them at once, no useful causal attribution is possible. Each should instead be varied while holding the observation budget, robot population, physical authority and accepted-output rule fixed. One experiment deliberately introduces packet delay distribution versus mean delay while a second performs a blinded challenge involving out-of-order reservations at a shared destination; the third withholds information about loss bursts versus independent packet erasures until the controller has committed to a prediction. The reference readout is coordination time penalty [s], observed with independent synchronized camera event times and hardware timestamp logs that do not share the scheduler clock. The strongest available explanation may still be shared clock error, unlogged retransmissions, physical motion latency and packet batching can impersonate improved coordination. The resulting counterexample is valuable even if the robot motion appears smooth. Every failed unit and every absent robot stays in the raw evidence inventory.  Finally the transfer laboratory confronts latency observability with missing timestamps, boundary at which centralized control outperforms peers and cross-device clock transfer without calibration reuse. These are related but distinguishable causes in swarm communication latency. If the investigator changes two of them at once, no useful causal attribution is possible. Each should instead be varied while holding the observation budget, robot population, physical authority and accepted-output rule fixed. One experiment deliberately introduces latency observability with missing timestamps while a second performs a blinded challenge involving boundary at which centralized control outperforms peers; the third withholds information about cross-device clock transfer without calibration reuse until the controller has committed to a prediction. The reference readout is coordination time penalty [s], observed with independent synchronized camera event times and hardware timestamp logs that do not share the scheduler clock. The strongest available explanation may still be shared clock error, unlogged retransmissions, physical motion latency and packet batching can impersonate improved coordination. A future laboratory should be able to reproduce this precise disagreement without the original authors. Every failed unit and every absent robot stays in the raw evidence inventory.  The minimum candidate for F063 is recoverable five-agent nonliving microswarm assembly stage with independent camera tracking, timestamped message logs and a physical stop. It is deliberately recoverable and nonliving. Its claim is narrow: time-stamped peer coordination can bound assembly delay over realistic packet delay and loss without relying on a hidden common clock. Test that statement against single-robot or centrally scheduled controller under identical work, imaging, material and total energy budgets, under the same sample and resource budget, and require the independent observer to recover the raw endpoint without consulting the controller. The conditions for refusal are equally explicit: halt if timestamp synchronization cannot be independently reconstructed, stale commands exceed safety age or completion becomes unverifiable. Once such a condition is met, a sophisticated algorithm has no authority to continue a forbidden physical action or to replace an invalid observation with its own simulation.  F064  |  MANUFACTURING RESILIENCE UNDER MICROROBOT FAILURE AT THE LIMIT  Resilience is often summarized by a dramatic demonstration: one robot stops, four keep moving, and the rest of the pattern appears orderly. But what became of the stopped machine and its payload? Was a failed task merely moved outside the camera frame? Was a loose component left in the assembly chamber? The proposed primary metric is the percentage of independently qualified manufacturing throughput retained during a controlled failure relative to matched healthy operation. Yet this percentage must be accompanied by a second, noncompensable safety question: whether every agent and object can be recovered or securely contained.  Fault injection should not occur only in forgiving locations. It should disable the strongest agent, the robot carrying the only critical part, a device in a bottleneck and a robot whose sensor reports the wrong position. Every fault belongs in the denominator, including those that terminate a run before a new product can be photographed. A recovery policy that maintains speed but violates the collision or containment boundary is not an acceptable resilient controller. The emergency stop is not a soft suggestion or an optimization penalty; it is a higher-priority rule.  The first boundary experiment studies single-agent hard stall while carrying a payload, random dropout versus adversarial dropout location and failure of the highest-capacity assembler. These are related but distinguishable causes in fault-tolerant swarm manufacturing. If the investigator changes two of them at once, no useful causal attribution is possible. Each should instead be varied while holding the observation budget, robot population, physical authority and accepted-output rule fixed. One experiment deliberately introduces single-agent hard stall while carrying a payload while a second performs a blinded challenge involving random dropout versus adversarial dropout location; the third withholds information about failure of the highest-capacity assembler until the controller has committed to a prediction. The reference readout is throughput retained under failure [%], observed with externally timed qualified completions and an independent robot-recovery ledger with all abandoned specimens counted. The strongest available explanation may still be easier remaining jobs, abandoned failed robots, unnoticed contamination and a selectively shortened denominator can make the recovered swarm appear resilient. The resulting counterexample is valuable even if the robot motion appears smooth. Every failed unit and every absent robot stays in the raw evidence inventory.  Finally the transfer laboratory confronts chain reaction near a narrow assembly throat, complete-attempt denominator during repeated failures and cross-lab recovery with different field geometry. These are related but distinguishable causes in fault-tolerant swarm manufacturing. If the investigator changes two of them at once, no useful causal attribution is possible. Each should instead be varied while holding the observation budget, robot population, physical authority and accepted-output rule fixed. One experiment deliberately introduces chain reaction near a narrow assembly throat while a second performs a blinded challenge involving complete-attempt denominator during repeated failures; the third withholds information about cross-lab recovery with different field geometry until the controller has committed to a prediction. The reference readout is throughput retained under failure [%], observed with externally timed qualified completions and an independent robot-recovery ledger with all abandoned specimens counted. The strongest available explanation may still be easier remaining jobs, abandoned failed robots, unnoticed contamination and a selectively shortened denominator can make the recovered swarm appear resilient. A future laboratory should be able to reproduce this precise disagreement without the original authors. Every failed unit and every absent robot stays in the raw evidence inventory.  The minimum candidate for F064 is recoverable five-agent nonliving microswarm assembly stage with independent camera tracking, timestamped message logs and a physical stop. It is deliberately recoverable and nonliving. Its claim is narrow: a preregistered failover policy retains a higher share of pre-failure qualified throughput while physically retrieving or isolating disabled agents. Test that statement against single-robot or centrally scheduled controller under identical work, imaging, material and total energy budgets, under the same sample and resource budget, and require the independent observer to recover the raw endpoint without consulting the controller. The conditions for refusal are equally explicit: halt if any failed robot is unaccounted for, recovery causes an unauthorized collision, or accepted output cannot be independently certified. Once such a condition is met, a sophisticated algorithm has no authority to continue a forbidden physical action or to replace an invalid observation with its own simulation.  F065  |  COST-EFFECTIVENESS OF SWARM VERSUS SINGLE-ROBOT MANUFACTURING AT THE LIMIT  The economic question should arrive after quality, not replace it. If the product does not pass an independent functional or material qualification assay, a cheap movement cannot be booked as a successful output. Cost per function-qualified unit must include the field generator, charging and cooling, camera occupancy, human intervention, robot retrieval, lost payloads, rejected products, maintenance, calibration and the amortized value of equipment. The denominator includes every accepted piece and never simply the most attractive subset of started experiments.  A swarm can be faster in one production window and costlier in a smaller batch. Capital utilization, job queue length, spare-agent capacity, restart overhead, electricity and rejected yield shift the answer. Break-even volume is a hypothesis with an explicit domain, not a promise of eventual savings. The relevant control is a single robot or centrally managed set of robots run under the same maturity of engineering, not a neglected comparator. The most credible result may identify a restricted workload region in which distributed production is defensible and a larger region where it should not be used.  The first boundary experiment studies robot-hour amortization for repeated batches, energy per accepted output and field-generator overhead and microscope occupancy and operator intervention time. These are related but distinguishable causes in full-cost swarm manufacturing. If the investigator changes two of them at once, no useful causal attribution is possible. Each should instead be varied while holding the observation budget, robot population, physical authority and accepted-output rule fixed. One experiment deliberately introduces robot-hour amortization for repeated batches while a second performs a blinded challenge involving energy per accepted output and field-generator overhead; the third withholds information about microscope occupancy and operator intervention time until the controller has committed to a prediction. The reference readout is cost per function-qualified unit [USD/unit], observed with independent material, labor, instrument, energy and lost-unit ledger linked to a blind functional qualification assay. The strongest available explanation may still be hidden camera time, unpriced failed agents, easier specimens and postselection of favorable pieces can make swarm output seem economical. The resulting counterexample is valuable even if the robot motion appears smooth. Every failed unit and every absent robot stays in the raw evidence inventory.  Finally the transfer laboratory confronts Pareto frontier for cost and cell-compatible quality, break-even demand under variable batch size and external accounting audit across independent laboratories. These are related but distinguishable causes in full-cost swarm manufacturing. If the investigator changes two of them at once, no useful causal attribution is possible. Each should instead be varied while holding the observation budget, robot population, physical authority and accepted-output rule fixed. One experiment deliberately introduces Pareto frontier for cost and cell-compatible quality while a second performs a blinded challenge involving break-even demand under variable batch size; the third withholds information about external accounting audit across independent laboratories until the controller has committed to a prediction. The reference readout is cost per function-qualified unit [USD/unit], observed with independent material, labor, instrument, energy and lost-unit ledger linked to a blind functional qualification assay. The strongest available explanation may still be hidden camera time, unpriced failed agents, easier specimens and postselection of favorable pieces can make swarm output seem economical. A future laboratory should be able to reproduce this precise disagreement without the original authors. Every failed unit and every absent robot stays in the raw evidence inventory.  The minimum candidate for F065 is recoverable five-agent nonliving microswarm assembly stage with independent camera tracking, timestamped message logs and a physical stop. It is deliberately recoverable and nonliving. Its claim is narrow: the swarm lowers audited full cost per independently function-qualified output rather than merely raising raw placement speed. Test that statement against single-robot or centrally scheduled controller under identical work, imaging, material and total energy budgets, under the same sample and resource budget, and require the independent observer to recover the raw endpoint without consulting the controller. The conditions for refusal are equally explicit: halt cost claims when any major cost category is missing, the acceptance assay fails or functional quality is inferior to the matched comparator. Once such a condition is met, a sophisticated algorithm has no authority to continue a forbidden physical action or to replace an invalid observation with its own simulation.  HOW THE FIVE FLAGSHIPS COUPLE WITHOUT ERASING THEIR SCIENTIFIC IDENTITIES  An integrated swarm manufacturing platform can be understood as an evidence graph rather than a single score. Self-organization determines whether a group finds a stable configuration. Allocation determines which agent has authority to work on which piece. Communication permits reservations and release decisions to move through the group. Resilience determines what happens when a component of the group disappears or gives invalid information. Economics determines whether the independently accepted output justifies the resources. Each relation has a different mathematical unit and an independent failure condition. A good result on one axis cannot compensate for a failure of another safety or qualification gate.  For example, strong ordering may make it easier to position many robots around a scaffold, but it can also increase crowding and collision. A more responsive local auction may raise job throughput until the communication channel saturates. Shorter messages can lower median delay while leaving rare stale commands hazardous. Spare robots can retain production under failure while increasing total energy and capital cost. The scientific project is to map those trade-offs, not to assert that coupling is beneficial by definition. A valid platform should publish the regions in which combined architecture is better, equivalent or worse than simpler alternatives.  The forty-two synthetic response surfaces in the companion PDF are organized around five deliberately separate mathematical domains. One describes how local alignment gain and communication dropout affect a dimensionless order proxy. Another studies accepted task throughput as a function of agent count and queued work. A third relates message delay and packet loss to seconds of coordination penalty. The fourth examines faulted-agent percentage and reserve capacity against retained qualified throughput. The fifth varies coordination overhead and accepted yield to produce audited cost per qualified unit. Each surface uses declared ranges, a frozen equation, and CSV values that can be regenerated from attached Python. None of these curves is fitted to cells, real robots or organ function data.  An especially important counterfactual concerns the shared field. Micro-objects can respond collectively to the same field even when no agent communicates with another. Therefore visual correlation and directional agreement are at best a preliminary observation. Separating common driving from peer intelligence requires controlled link disablement, external field recordings, matched passive and centrally controlled agents, independent three-dimensional trajectory recovery, and the ability to retain null outcomes. A local algorithm that offers no further gain over common-field control may still be useful as a simulation tool, but it cannot claim evidence of distributed robotic autonomy.  Another counterfactual concerns selection. A research team may count only the robots that stayed in focus, only the work items eventually completed, only the network messages that arrived, and only the products that passed. Four different denominators can then manufacture four attractive performance figures from one unproductive experiment. The full-attempt record should instead disclose all commissioned agents, initiated tasks, transmitted messages, untracked time, payload losses, incomplete structures and independent quality outcomes. The result may look less elegant, but it becomes a claim that another laboratory can actually test.  The two hundred Research Gates turn these vulnerabilities into invitations. A gate can ask whether the self-organized order survives the removal of peer information, whether task throughput holds after a concealed deadline burst, whether an event remains causally ordered under hidden clock drift, whether a disabled payload carrier can be retrieved, or whether lower apparent costs survive an external accountant who prices every rejected unit. Each Gate is a separate Origin, Extreme Extrapolation, Future Research Plan sequence. The conceptual and counterfactual diagrams are proposed structures to clarify scientific decisions; they are not evidence that the depicted systems exist or work.  Thirty-three Phoenix Answer Embryos offer bounded next-generation engineering objects: a peer-link disconnect station, a dual-view collision sentinel, a task ownership ledger, a stale-command safety veto, a faulted-payload recovery tile, an independent output qualification camera, and a full-cost auditor, among other possibilities. Their common promise is not that all will succeed. It is that each can be assembled as a minimum nonliving experimental object, exposed to a concrete rival mechanism, compared fairly, and retired when it fails. A failed prototype can remain scientifically valuable if its data and reasons for retirement are reconstructable.  THE ROLE OF THE MOTHER DOCUMENTS AND THE LIMIT OF THE EVIDENCE  The official two-hundred-flagship STARLI atlas provides the F061\u2013F065 topic identities, broad candidate relation and twelve-part study planning framework. The supplied F18 organ-chip research mother contributes a separate manufacturing-to-function boundary: placing cells precisely or producing geometric order is not evidence of an independent physiological endpoint. The STARLI smart manufacturing DOI provides source lineage for production and quality accounting. External microrobotics literature supplies methodological examples of field actuation and microfluidic engineering. These are reference and design roles, not independent confirmation of the candidate swarm advantages in this publication. Every proposed advantage remains prospective and untested.  A living-tissue claim would require separately reviewed and independently measured functional assays in an appropriate model, including sample identity, environmental exposure, contamination, viability, and material residues. None of those is supplied by a synthetic 3D curve or by the existence of a robotic assembly plan. No portion of this research working edition constitutes a clinical intervention protocol or regulatory certification. All robot actions described for the minimum validation setting remain nonliving and recoverable, with human authority and an independent hard stop. Future researchers may publish negative results, unaccounted losses, or cases in which simpler methods dominate.  The deepest inheritance of Family 13 is a method for asking a better question of complexity. When five robots appear more intelligent than one, what new capability has actually been demonstrated, by whom was it independently measured, what simpler apparatus could have done the same job, and which adverse event forces the research claim to stop? A civilization of scientific inquiry becomes stronger when it allows a model to be contradicted without treating contradiction as a betrayal. Every careful refusal becomes a map of where the next research gate begins.  SELECT DOI CONTEXT \u2014 METHOD ANCHORS ONLY STARLI F18 organ-chip research mother: https://doi.org/10.5281/zenodo.23646491 STARLI smart manufacturing mother: https://doi.org/10.5281/zenodo.23046134 Medical Microrobots, methodological review: https://doi.org/10.1146/annurev-bioeng-081523-033131 Micro/nanorobots and microfluidics: https://doi.org/10.1039/D3LC00909B 3D-printed microrobots, background methods: https://doi.org/10.1039/D4BM00674G  \u2615 SUPPORT STARLI RESEARCH GATES STARLI research publications remain freely accessible. Voluntary contributions can support the continuation of research questions, public scientific documents, and future generations of investigators. Support is optional: https://ko-fi.com/starli33 Let beauty have the ability to continue happening.",
       "evidence_state": "observed",
       "identifiers": {
@@ -35666,22 +36200,51 @@
         "bioproject": "PRJEB110977"
       },
       "metadata": {
+        "identifier_conflicts": {
+          "sra_uid": [
+            "48165732",
+            "48166792",
+            "48167350",
+            "48168876",
+            "48169754",
+            "48170144",
+            "48170317",
+            "48170618"
+          ]
+        },
         "identity_basis": {
           "identifier_type": "bioproject",
           "identifier_value": "PRJEB110977"
         },
-        "observation_count": 1,
+        "observation_count": 9,
         "source_record_ids": [
-          "bioproject:PRJEB110977"
+          "bioproject:PRJEB110977",
+          "sra:48165732",
+          "sra:48166792",
+          "sra:48167350",
+          "sra:48168876",
+          "sra:48169754",
+          "sra:48170144",
+          "sra:48170317",
+          "sra:48170618"
         ]
       },
       "observation_ids": [
-        "obs-3271eb2987c44057161a"
+        "obs-3271eb2987c44057161a",
+        "obs-4dfe6a5c17dbd440ecaf",
+        "obs-507baf2cfcb88b9c6777",
+        "obs-68e741e9d310e24476c7",
+        "obs-a8ccfcd1cf20373ae41d",
+        "obs-a932df3b586c26566e0a",
+        "obs-de21d58635e4e831cd04",
+        "obs-e9763fb411d67de5db10",
+        "obs-ee205b23cba4168b28bf"
       ],
       "record_id": "cbx-4cbcf9978ed8fec3",
       "record_type": "dataset",
       "sources": [
-        "bioproject"
+        "bioproject",
+        "sra"
       ]
     },
     {
@@ -36469,6 +37032,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Supporting Dataset for \"Transfer function reveals fast, mixed and slow recharge response in diverse fractured rock lithologies of southeastern Australia\"",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24769146"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24769146"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24769146"
+        ]
+      },
+      "observation_ids": [
+        "obs-7bc9a787a25a80e357a7"
+      ],
+      "record_id": "cbx-4eaf617c8b9b0fb4",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Efficacy of a Telehealth Delivered Group Lifestyle Balance for People Post Stroke (tGLB-CVA)",
       "evidence_state": "observed",
       "identifiers": {
@@ -36830,6 +37419,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "DICOM-harmonized anatomy and pathology annotations for the National Lung Screening Trial cohort",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1038/s41597-026-08883-9"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1038/s41597-026-08883-9"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7212285294"
+        ]
+      },
+      "observation_ids": [
+        "obs-f5071abf61520dc37d2d"
+      ],
+      "record_id": "cbx-4f9db76329676ab9",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
@@ -37456,6 +38071,33 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Disruption of mesendoderm lineage allocation and fate via loss of canonical WNT co-repression underlies ZIC3-associated congenital heart defects",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE301621",
+        "geo": "GSE301621"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE301621"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE301621"
+        ]
+      },
+      "observation_ids": [
+        "obs-70b95526be842e95bb6e"
+      ],
+      "record_id": "cbx-515d028bf16d028c",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
       ]
     },
     {
@@ -38978,6 +39620,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Target Trial Emulation of Metformin for Dementia Prevention in All of Us: Robustness to Cohort and Confounder Definitions",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.02.26367055"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.02.26367055"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.11.02.26367055:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-cd2346b2eb037b8bb701"
+      ],
+      "record_id": "cbx-54db4ac89e0cf6f7",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "REMAG: Recovering high-quality eukaryotic genomes from complex metagenomes v0.6.1",
       "evidence_state": "observed",
       "identifiers": {
@@ -39591,6 +40259,33 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Decoding m6A RNA methylomes reveals Igf2bp1 as a shared limiting factor to direct reprogramming",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE342649",
+        "geo": "GSE342649"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE342649"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE342649"
+        ]
+      },
+      "observation_ids": [
+        "obs-91a60aab9a9a7a8782cd"
+      ],
+      "record_id": "cbx-55f54b497b70ce6d",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Refining E-detectioN Tools for Emerging mental disoRders (ENTER) to identify young people at clinical high risk for psychosis in the community: model development and internal validation",
       "evidence_state": "observed",
       "identifiers": {
@@ -39601,12 +40296,14 @@
           "identifier_type": "doi",
           "identifier_value": "10.64898/2026.10.05.26364756"
         },
-        "observation_count": 1,
+        "observation_count": 2,
         "source_record_ids": [
-          "medrxiv:10.64898/2026.10.05.26364756:1"
+          "medrxiv:10.64898/2026.10.05.26364756:1",
+          "medrxiv:10.64898/2026.10.05.26364756:2"
         ]
       },
       "observation_ids": [
+        "obs-5e2603e4dafd5db6ba00",
         "obs-b15f6c9cf46b6391d1f7"
       ],
       "record_id": "cbx-55f6ccfe440c207e",
@@ -40332,6 +41029,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "PPARgamma Activation by Losartan in Hypertensive Patients: The Importance of Losartan-Metabolites",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT00561327"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT00561327"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT00561327"
+        ]
+      },
+      "observation_ids": [
+        "obs-de6b69c5ac3daab56261"
+      ],
+      "record_id": "cbx-572decad61c23613",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -42753,6 +43476,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "When can a prerequisite graph mined from learner logs be pruned without labels? An evaluation under real exposure (code, results and run files)",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24769447"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24769447"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24769447"
+        ]
+      },
+      "observation_ids": [
+        "obs-25751d91350c3d9eef3a"
+      ],
+      "record_id": "cbx-5d08c35d49dfcef1",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "A Fast-And-Frugal Tree for Case Finding of Diagnosed Angina Among Adults Not Receiving Cardiovascular Treatment: A UK Biobank Analysis.",
       "evidence_state": "observed",
       "identifiers": {
@@ -43409,6 +44158,33 @@
     },
     {
       "aliases": [],
+      "canonical_name": "WGS of ARGA00864",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1133624",
+        "sra": "SRA2609560"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1133624"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "sra:SRA2609560"
+        ]
+      },
+      "observation_ids": [
+        "obs-3a658df94000692af589"
+      ],
+      "record_id": "cbx-5e7483e847d04203",
+      "record_type": "dataset",
+      "sources": [
+        "sra"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Study of the Corelation Between Circulating Nuclearsome and SIRS Happened After Congential Cardiac Surgery",
       "evidence_state": "observed",
       "identifiers": {
@@ -43637,6 +44413,32 @@
         "obs-f3de7a86c4329a19aedc"
       ],
       "record_id": "cbx-5eb0d624f7aa86a1",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Current gaps in downstream applications of fMRI foundation models: lessons learned from BrainLM & BrainHarmonix on Prevent-AD",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.10.22.26366227"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.10.22.26366227"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.10.22.26366227:2"
+        ]
+      },
+      "observation_ids": [
+        "obs-4590f371a93f9a778fd6"
+      ],
+      "record_id": "cbx-5eb6d2ba9e2e4b8d",
       "record_type": "publication",
       "sources": [
         "medrxiv"
@@ -43875,6 +44677,32 @@
       ],
       "record_id": "cbx-5f4c21854328a2d1",
       "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Baseline Vegetation Structure, Seasonal Dynamics, and Conservation Priorities in Wadi Awatib, Central Sudan",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24760348"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24760348"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24760348"
+        ]
+      },
+      "observation_ids": [
+        "obs-b46bdbac4669446fadf9"
+      ],
+      "record_id": "cbx-5f6463aa0e41b859",
+      "record_type": "dataset",
       "sources": [
         "zenodo"
       ]
@@ -44563,6 +45391,33 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Spatiotemporal Transcriptomics Reveals Macrophage-Dependent Niches Driving Angiogenesis in Ischemic Cardiac Repair",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE341577",
+        "geo": "GSE341577"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE341577"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE341577"
+        ]
+      },
+      "observation_ids": [
+        "obs-1e36122265618752bf6f"
+      ],
+      "record_id": "cbx-612193961a1385a3",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
       ]
     },
     {
@@ -45928,6 +46783,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Quantitative deep motor phenotyping of 102 people with SCN2A, KCNQ2, CSNK2A1, CACNA1A or SCN8A-related disorders",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.03.26365785"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.03.26365785"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.11.03.26365785:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-670086e3ad9757f7eb47"
+      ],
+      "record_id": "cbx-6369055b90466d3f",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Situating Actions - Is Open Learning Accumulative or Subtractive?",
       "evidence_state": "observed",
       "identifiers": {
@@ -46810,6 +47691,33 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Evolution of diagnostic reference levels in paediatric cardiac interventional procedures: a narrative review.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1016/j.apradiso.2026.113057",
+        "pmid": "42962503"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1016/j.apradiso.2026.113057"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "pubmed:42962503"
+        ]
+      },
+      "observation_ids": [
+        "obs-afafcdf01a404528665c"
+      ],
+      "record_id": "cbx-65697d1351272594",
+      "record_type": "publication",
+      "sources": [
+        "pubmed"
       ]
     },
     {
@@ -47728,6 +48636,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Neurobehavioral Correlates of Caffeine on Anxiety, Avoidance and Interoception in Healthy Individuals and Panic Disorder.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT06145490"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT06145490"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT06145490"
+        ]
+      },
+      "observation_ids": [
+        "obs-51f51b75bdb65d126aa5"
+      ],
+      "record_id": "cbx-6786d4cc509c9d20",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Comparison Between Effect of Systemic Fentanyl Infusion and Fentanyl Added as An Adjuvant to Lidocaine in Bier Block For Controlling Pain in Patients Undergoing Hand Surgeries",
       "evidence_state": "observed",
       "identifiers": {
@@ -47965,6 +48899,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Google Classroom utilization and mathematics performance of teacher education students",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.11591/edulearn.v20i1.22729"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.11591/edulearn.v20i1.22729"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24769170"
+        ]
+      },
+      "observation_ids": [
+        "obs-15dbb93c78f044784475"
+      ],
+      "record_id": "cbx-682b302a1617bcc8",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Machine Learning identification in patients with aortic valve stenosis of a myocardial miRNA signature predictive of reverse cardiac remodelling after valve replacement",
       "evidence_state": "observed",
       "identifiers": {
@@ -48013,6 +48973,32 @@
       "record_type": "publication",
       "sources": [
         "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Counting Penguins: pipeline code",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24768857"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24768857"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24768857"
+        ]
+      },
+      "observation_ids": [
+        "obs-dace729f009d990b4729"
+      ],
+      "record_id": "cbx-683ae941096c11cb",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -48430,6 +49416,33 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Cardiomyocyte-derived ACE2/Ang-(1-7) axis mediates DIZE-induced inhibition of TGF-\u03b2 signaling to attenuate cardiac fibrosis following myocardial infarction",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE351364",
+        "geo": "GSE351364"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE351364"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE351364"
+        ]
+      },
+      "observation_ids": [
+        "obs-9144766ffe7e5e37732e"
+      ],
+      "record_id": "cbx-68f0138a09b4c1e4",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
       ]
     },
     {
@@ -49395,6 +50408,33 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Integrated single-cell transcriptomics and machine learning identify macrophage RPS26 as a potential biomarker for atrial fibrillation.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1016/j.prp.2026.156743",
+        "pmid": "43056799"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1016/j.prp.2026.156743"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "pubmed:43056799"
+        ]
+      },
+      "observation_ids": [
+        "obs-cb2c0f3a6b0e8084b953"
+      ],
+      "record_id": "cbx-6b7e82d911530852",
+      "record_type": "publication",
+      "sources": [
+        "pubmed"
       ]
     },
     {
@@ -51245,6 +52285,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Marine data from continuous acquisition systems on board the R/V Miguel Oliver in Spanish waters in the framework of Air-Sea interaction studies (2014-2023)",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24769572"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24769572"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24769572"
+        ]
+      },
+      "observation_ids": [
+        "obs-577fd222c1a3667f1861"
+      ],
+      "record_id": "cbx-6fae1d9a57195e81",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Computational Echocardiography for Heart Failure: Bench or Bedside?",
       "evidence_state": "observed",
       "identifiers": {
@@ -51372,6 +52438,34 @@
         "obs-d1b6eaf7b8d874415ec2"
       ],
       "record_id": "cbx-70064a60e3a90948",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "A reduced TBX5-dependent gene regulatory network links atrial fibrillation and heart failure [snRNA-seq]",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE356723",
+        "geo": "GSE356723",
+        "pmid": "41731058"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE356723"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE356723"
+        ]
+      },
+      "observation_ids": [
+        "obs-e26d4c6ff7b1955006a8"
+      ],
+      "record_id": "cbx-7007043b277b453a",
       "record_type": "dataset",
       "sources": [
         "geo"
@@ -52239,6 +53333,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Physiological Associations and Person-Independent Classification of Arousal and Valence from Heart Rate Variability During Standardized Acting-Based Emotional Expression",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.3390/app162311938"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.3390/app162311938"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7165168566"
+        ]
+      },
+      "observation_ids": [
+        "obs-fcdfcfb1c6a19bfe511a"
+      ],
+      "record_id": "cbx-71f4fbe45fc013cc",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Collections of Blood and Stool Samples in Patients With Acute Hepatitis",
       "evidence_state": "observed",
       "identifiers": {
@@ -52874,6 +53994,32 @@
         "obs-36f3f4e7b7af03088434"
       ],
       "record_id": "cbx-739f904ac3b819a5",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Air-Sea Interaction: Heat and Momentum Fluxes based on data records from the R/V Angeles Alvarino around Spanish waters (2013-2023)",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24769553"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24769553"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24769553"
+        ]
+      },
+      "observation_ids": [
+        "obs-1d5d009485973b5f6952"
+      ],
+      "record_id": "cbx-73a4f1bc98d2e103",
       "record_type": "dataset",
       "sources": [
         "zenodo"
@@ -53721,6 +54867,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Effect of a Preoperative Video Education Program on ICU Delirium After CABG (VIDEO-CABG Trial)",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT07570420"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT07570420"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT07570420"
+        ]
+      },
+      "observation_ids": [
+        "obs-39cbda80f613919813c0"
+      ],
+      "record_id": "cbx-759fb85a57c0e672",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Quantum-inspired context-aware adaptive federated edge intelligence for privacy-preserving healthcare analytics",
       "evidence_state": "observed",
       "identifiers": {
@@ -54445,6 +55617,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Redesigning the Eterna100 RNA design benchmark for the Vienna 2 folding engine",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1101/2021.08.26.457839"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1101/2021.08.26.457839"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.1101/2021.08.26.457839:3"
+        ]
+      },
+      "observation_ids": [
+        "obs-6c6f82834f39f8511d8d"
+      ],
+      "record_id": "cbx-770f48f563bae3c9",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
       ]
     },
     {
@@ -55804,6 +57002,32 @@
       "record_type": "publication",
       "sources": [
         "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Design and Development of a Secure Edge AI Gateway for Industrial Predictive Maintenance",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24769692"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24769692"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24769692"
+        ]
+      },
+      "observation_ids": [
+        "obs-f7a4251c7e98c0751eb9"
+      ],
+      "record_id": "cbx-7a4c9f8ed1f67a89",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -58436,6 +59660,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "infoqualitylab/retraction-indexing-agreement: Fall 2026 Preprint Final Code",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24382523"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24382523"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24382523"
+        ]
+      },
+      "observation_ids": [
+        "obs-57e6c8a11075ba92e41f"
+      ],
+      "record_id": "cbx-7f81ecdcaaa36c50",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Code and data for: The wave concept iterative procedure as a matrix-free linear system: operator bound and deflated restarting for double-screen absorbing frequency selective surfaces",
       "evidence_state": "observed",
       "identifiers": {
@@ -58902,6 +60152,32 @@
         "obs-fa56829f3531829ca07f"
       ],
       "record_id": "cbx-803040a0e98ba669",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Proceedings of Australian Federal Parliament: An Analytical Database",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24768268"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24768268"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24768268"
+        ]
+      },
+      "observation_ids": [
+        "obs-dded2c97a58371f64a92"
+      ],
+      "record_id": "cbx-8050e1951dd92b58",
       "record_type": "dataset",
       "sources": [
         "zenodo"
@@ -59724,6 +61000,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Marine and terrestrial species occurrence data for French Polynesia",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24769574"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24769574"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24769574"
+        ]
+      },
+      "observation_ids": [
+        "obs-31cececffa79f2120c1f"
+      ],
+      "record_id": "cbx-81ef755710760246",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "External versus Internal Focus during Abdominal Bracing exercises for Nonspecific Low Back Pain: A Pilot Trial",
       "evidence_state": "observed",
       "identifiers": {
@@ -60063,6 +61365,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "The Effect of Phenylephrine and Ephedrine on Microvascular Blood Flow",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT02252627"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT02252627"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT02252627"
+        ]
+      },
+      "observation_ids": [
+        "obs-faa695a26cec13c312a4"
+      ],
+      "record_id": "cbx-828af689e0bdecc5",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -65883,6 +67211,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Amiodarone for the Prevention of Reperfusion Ventricular Fibrillation",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT00587483"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT00587483"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT00587483"
+        ]
+      },
+      "observation_ids": [
+        "obs-137d09a086bba9b43f55"
+      ],
+      "record_id": "cbx-8f240b0f4d065016",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "fair-geo-fm",
       "evidence_state": "observed",
       "identifiers": {
@@ -69346,6 +70700,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Drug-durg Interaction of ZSP1273 With Digoxin, Rosuvastatin,Itraconazole and Probenecid",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT05954624"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT05954624"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT05954624"
+        ]
+      },
+      "observation_ids": [
+        "obs-43e781491d772d89cd5c"
+      ],
+      "record_id": "cbx-95e2a702cbcdc920",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Role of Gamification in Improving User Engagement and Interaction Within Libraries",
       "evidence_state": "observed",
       "identifiers": {
@@ -70902,6 +72282,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Improving Prescription and Delivery of Resistance Exercise Training for Older People with Sarcopenia or Physical Frailty: Results from Wave Two of The Benchmarking Exercise Programme for Older People (BEPOP) Quality Improvement Initiative",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.22540/jfsf-11-300"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.22540/jfsf-11-300"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7223807600"
+        ]
+      },
+      "observation_ids": [
+        "obs-008d5fbe2bf5c8ad6520"
+      ],
+      "record_id": "cbx-988113264f2851d8",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Coupled Error Information for Quadratic Goal Comparisons: Code and Reproducibility Companion",
       "evidence_state": "observed",
       "identifiers": {
@@ -72379,6 +73785,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Paresthesia in Hand and Antebrachium Following CardiacSurgery: Incidence, Risk Factors and Clinical Course",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT06088823"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT06088823"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT06088823"
+        ]
+      },
+      "observation_ids": [
+        "obs-d3aae62deed2cf05e055"
+      ],
+      "record_id": "cbx-9bd67e57b60bc244",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Systemic privacy risks of personal data exposure through conversational large language model agents",
       "evidence_state": "observed",
       "identifiers": {
@@ -72984,6 +74416,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Landsat-derived LST, NDVI, NDBI and land-cover rasters (2005\u20132026) and analysis scripts for a 57.39 ha campus plot in Malang, Indonesia",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24768472"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24768472"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24768472"
+        ]
+      },
+      "observation_ids": [
+        "obs-70e20276bdcac5cb75b1"
+      ],
+      "record_id": "cbx-9d33a977833d9be1",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Identifiability of metabolic resilience from sparse longitudinal metabolomics",
       "evidence_state": "observed",
       "identifiers": {
@@ -73421,6 +74879,32 @@
         "obs-9c2eb66a30317ac74f12"
       ],
       "record_id": "cbx-9ea73199d5954f88",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Independent Research Essays on AI, Power, Knowledge, and Society: A Collection of Fifteen Works",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24768868"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24768868"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24768868"
+        ]
+      },
+      "observation_ids": [
+        "obs-50b58b413ca1c2142aea"
+      ],
+      "record_id": "cbx-9eaa695db671fef4",
       "record_type": "other",
       "sources": [
         "zenodo"
@@ -76107,6 +77591,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "STeP: A Framework for Solving Scientific Video Inverse Problems with Spatiotemporal Diffusion Priors",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.48550/arxiv.2504.07549"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.48550/arxiv.2504.07549"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W4417113147"
+        ]
+      },
+      "observation_ids": [
+        "obs-c71953f92d89bdde8f83"
+      ],
+      "record_id": "cbx-a3ddc41d131a6eca",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Real-World Outcomes in COPD Patients Starting Trixeo (Budesonide/Glycopyrronium/Formoterol) in Spain.",
       "evidence_state": "observed",
       "identifiers": {
@@ -78635,6 +80145,32 @@
       "record_type": "publication",
       "sources": [
         "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "A Study Of PF-04447943 Compared To Placebo In Subjects With Mild To Moderate Alzheimer's Disease",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT00930059"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT00930059"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT00930059"
+        ]
+      },
+      "observation_ids": [
+        "obs-594d9071a13f2d116a89"
+      ],
+      "record_id": "cbx-a85e095c335e10e4",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -81355,6 +82891,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Multi-model forecasting of respiratory disease activity in Germany during the 2024-2025 season",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.07.20.26358471"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.07.20.26358471"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.07.20.26358471:2"
+        ]
+      },
+      "observation_ids": [
+        "obs-2923d1c7e5de1fa37db7"
+      ],
+      "record_id": "cbx-aec5f82cfddc9465",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Ichthyomyzon castaneus Heart RNA",
       "evidence_state": "observed",
       "identifiers": {
@@ -83925,6 +85487,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Naming the Sky in Ethiopian Classrooms: Indigenous Astronomical Lexicon, Terminological Conventions, and Science Education Access",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24769409"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24769409"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24769409"
+        ]
+      },
+      "observation_ids": [
+        "obs-776a2ae07b08d9fdf5df"
+      ],
+      "record_id": "cbx-b54f5a32daa62b9b",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "QKI ensures splicing fidelity during cardiogenesis by engaging the U6 tri-snRNP to activate splicing at weak 5\u2019splice sites [RNA-Seq 2]",
       "evidence_state": "observed",
       "identifiers": {
@@ -84571,6 +86159,32 @@
       ],
       "record_id": "cbx-b792c42b1b407f84",
       "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Dataset for Sampling hard circuits with verifiably high fidelity",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24767891"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24767891"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24767891"
+        ]
+      },
+      "observation_ids": [
+        "obs-870dfaf104ee09884494"
+      ],
+      "record_id": "cbx-b7a065e9ccd8ca8d",
+      "record_type": "dataset",
       "sources": [
         "zenodo"
       ]
@@ -87281,6 +88895,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Reproducibility package for \"Bias-dependent microwave response of a YBCO split-ring resonator loaded with millimeter-scale YIG\"",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24768372"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24768372"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24768372"
+        ]
+      },
+      "observation_ids": [
+        "obs-0fc226913d21c63cbcc1"
+      ],
+      "record_id": "cbx-be4c4b300a9a13f1",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Dataset Multiple Account Instagram",
       "evidence_state": "observed",
       "identifiers": {
@@ -87330,6 +88970,32 @@
       "record_type": "publication",
       "sources": [
         "pubmed"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Parameter-Efficient Adaptation of Protein Language Models for Dual-Target Antimicrobial Peptide Discovery Under Strict Homology Constraints",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.10.31.763384"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.10.31.763384"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.10.31.763384:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-9a3823f03ab4b2337ea0"
+      ],
+      "record_id": "cbx-be759efc9741f2a6",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
       ]
     },
     {
@@ -88333,6 +89999,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "STREAM Trial - Statins in Multimorbid Older Adults Without Cardiovascular Disease",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT05178420"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT05178420"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT05178420"
+        ]
+      },
+      "observation_ids": [
+        "obs-aee5b34a16265cb602b0"
+      ],
+      "record_id": "cbx-c0c6e5ac4f5b6400",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -90002,6 +91694,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Changes in Lung Physiology and Cardiac Performance in Patients With Emphysema Post Bilateral RePneu Coil Treatment",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT02499380"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT02499380"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT02499380"
+        ]
+      },
+      "observation_ids": [
+        "obs-e6f8ecfffa496421baf6"
+      ],
+      "record_id": "cbx-c429072e2be5c69d",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Multiple tissue RNA-seq of [Phrynocephalus helioscopus (Pallas, 1771)]",
       "evidence_state": "observed",
       "identifiers": {
@@ -90259,6 +91977,32 @@
       "record_type": "publication",
       "sources": [
         "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "High Intensity Interval Training in UK Cardiac Rehabilitation Programmes",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT02784873"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT02784873"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT02784873"
+        ]
+      },
+      "observation_ids": [
+        "obs-8a0681c42bfdab7433e8"
+      ],
+      "record_id": "cbx-c4a0b7f9825193ae",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -91509,6 +93253,59 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Prediction of Postoperative Pain by Nociception Monitoring",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT05063227"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT05063227"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT05063227"
+        ]
+      },
+      "observation_ids": [
+        "obs-a655a6cadddc09ac4ada"
+      ],
+      "record_id": "cbx-c74848b6b8acbf08",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "A national cross-sectional analysis of regional and rural-urban variation in emergency medical services naloxone administration for suspected opioid overdose.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1016/j.josat.2026.210155",
+        "pmid": "43020186"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1016/j.josat.2026.210155"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "pubmed:43020186"
+        ]
+      },
+      "observation_ids": [
+        "obs-927c3e780c8f656718d7"
+      ],
+      "record_id": "cbx-c74eec3ca6aab252",
+      "record_type": "publication",
+      "sources": [
+        "pubmed"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Cardiovascular Epidemiology in Russian Federation",
       "evidence_state": "observed",
       "identifiers": {
@@ -91893,6 +93690,32 @@
         "obs-20dde60ea2089b1958c8"
       ],
       "record_id": "cbx-c82cb5d61ba8142d",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Ranking Is Not Deciding: Anytime Regret Guarantees for Robot Policy Deployment",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24768679"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24768679"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24768679"
+        ]
+      },
+      "observation_ids": [
+        "obs-51ce71cb2229ba9437a3"
+      ],
+      "record_id": "cbx-c8331671b9fa3a8e",
       "record_type": "other",
       "sources": [
         "zenodo"
@@ -95565,6 +97388,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Stroke Prevention and Rhythm Control Therapy STEEER-AF",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT04396418"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT04396418"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT04396418"
+        ]
+      },
+      "observation_ids": [
+        "obs-5b84ccac039e1068bc20"
+      ],
+      "record_id": "cbx-d0325073da473131",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "A crop sequence dataset of the German federal state of North Rhine-Westphalia from 2019\u20132024",
       "evidence_state": "observed",
       "identifiers": {
@@ -95587,6 +97436,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Xanthigen and Its Impact on Weight and Metabolic Health",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT07519980"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT07519980"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT07519980"
+        ]
+      },
+      "observation_ids": [
+        "obs-978347b4a4f523ccde1b"
+      ],
+      "record_id": "cbx-d067350ad7d90d8f",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -97168,6 +99043,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Effects of Sodium-Glucose Cotransporter 2 Inhibitors on Kidney Function in Advanced Chronic Kidney Disease",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT06982079"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT06982079"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT06982079"
+        ]
+      },
+      "observation_ids": [
+        "obs-e58a2b53ad2e7407f1dd"
+      ],
+      "record_id": "cbx-d4ea9d73d1ee66bd",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Large Language Model\u2013Generated Exercise Prescriptions and Training Plans: A Systematic Review of Content Evaluation and Implementation Evidence",
       "evidence_state": "observed",
       "identifiers": {
@@ -98186,6 +100087,32 @@
         "obs-5870e3904eec0d23ffa6"
       ],
       "record_id": "cbx-d6d6a18c7ab8097f",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Postoperative Delirium After Total Knee Arthroplasty Under Regional Anesthesia",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT03120442"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT03120442"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT03120442"
+        ]
+      },
+      "observation_ids": [
+        "obs-34af4f3a9bd3addfe927"
+      ],
+      "record_id": "cbx-d6db0ebcfea2e73c",
       "record_type": "other",
       "sources": [
         "clinicaltrials"
@@ -99394,6 +101321,33 @@
     },
     {
       "aliases": [],
+      "canonical_name": "RNA seq of heart",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1570882",
+        "sra": "SRA2609583"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1570882"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "sra:SRA2609583"
+        ]
+      },
+      "observation_ids": [
+        "obs-4a819927839867ddf5ee"
+      ],
+      "record_id": "cbx-d9aa390e3605083c",
+      "record_type": "dataset",
+      "sources": [
+        "sra"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "ManyTypes4Py: A Benchmark Python Dataset for Machine Learning-based Type Inference",
       "evidence_state": "observed",
       "identifiers": {
@@ -100153,6 +102107,32 @@
         "obs-268c580467376a4cf9d6"
       ],
       "record_id": "cbx-db90139d3098a4a0",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "TryNBuy AI: Next-Generation Smart Shopping Experience",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24769837"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24769837"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24769837"
+        ]
+      },
+      "observation_ids": [
+        "obs-a85b04caacc985a89ab8"
+      ],
+      "record_id": "cbx-db92f96b967a2f9c",
       "record_type": "other",
       "sources": [
         "zenodo"
@@ -103771,6 +105751,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Data, code and results on cross-element pooling and local tests for self-compacting concrete strength and NDT calibration",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24768699"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24768699"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24768699"
+        ]
+      },
+      "observation_ids": [
+        "obs-70249503aa32a0ff6346"
+      ],
+      "record_id": "cbx-e1e653af997435af",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "BRIDGING THE AGENCY GAP IN DIGITAL TEACHER EDUCATION: A STRUCTURAL EQUATION MODELLING AND LEARNING ANALYTICS INVESTIGATION OF PRE-SERVICE TEACHERS' SELF-REGULATED LEARNING TRAJECTORIES.",
       "evidence_state": "observed",
       "identifiers": {
@@ -104803,6 +106809,32 @@
         "obs-f7683b730495ed325907"
       ],
       "record_id": "cbx-e4a8b68d4e53ca4e",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Distinct Sex-Associated Phenotypes of Sudden Cardiac Arrest Across Clinical, ECG, and Echocardiographic Domains: Replication in Two Communities and Comparison with the Framingham Heart Study",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.10.30.26366963"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.10.30.26366963"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.10.30.26366963:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-9412b84d404c6e068b32"
+      ],
+      "record_id": "cbx-e4ad7c0579ef9381",
       "record_type": "publication",
       "sources": [
         "medrxiv"
@@ -107429,6 +109461,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Analysis of Video Imaging in Newborns",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT03004482"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT03004482"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT03004482"
+        ]
+      },
+      "observation_ids": [
+        "obs-d8e178ae8807e9d3efc0"
+      ],
+      "record_id": "cbx-eab181956cee1322",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Single-Cell RNA Sequencing Unveils Macrophage Involvement in Aortic Valve Stenosis Progression [spatial transcriptome]",
       "evidence_state": "observed",
       "identifiers": {
@@ -109489,6 +111547,33 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Predicting expert-adjudicated appropriateness of postoperative antibiotic prescriptions from routine demographic, diagnostic and laboratory data: development and internal validation of machine learning models.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1016/j.diagmicrobio.2026.117766",
+        "pmid": "43072277"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1016/j.diagmicrobio.2026.117766"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "pubmed:43072277"
+        ]
+      },
+      "observation_ids": [
+        "obs-ce3ed83f454d800e736f"
+      ],
+      "record_id": "cbx-ef534ac8c370ad13",
+      "record_type": "publication",
+      "sources": [
+        "pubmed"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Seismic Data and Velocity Models (II) used in 'Towards Whole-Wavefield Inversion in Highly Scattering Volcanic Environments using Fourier Neural Operators'",
       "evidence_state": "observed",
       "identifiers": {
@@ -109745,6 +111830,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Clinical Protocol for Convalescent Plasma and Remdesivir Therapy in Nepal",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT04570982"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT04570982"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT04570982"
+        ]
+      },
+      "observation_ids": [
+        "obs-5a65b212a6eb5a926556"
+      ],
+      "record_id": "cbx-efdd039146c5a098",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -110551,6 +112662,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Air-Sea Interaction: Heat and Momentum Fluxes based on data records from the R/V Ramon Margalef around Spanish waters (2013-2023).",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24769561"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24769561"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24769561"
+        ]
+      },
+      "observation_ids": [
+        "obs-2ceefa2ac70dc99cf32b"
+      ],
+      "record_id": "cbx-f143182bc5f16518",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -113675,6 +115812,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Power optimization in 5G network bands using modified genetic algorithm",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.12928/telkomnika.v24i5.27024"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.12928/telkomnika.v24i5.27024"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24769582"
+        ]
+      },
+      "observation_ids": [
+        "obs-62643d819df000275cdc"
+      ],
+      "record_id": "cbx-f7d1966b702bb0a0",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Primary Care Intervention for PTSD in Ethiopia",
       "evidence_state": "observed",
       "identifiers": {
@@ -116027,6 +118190,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "MRAST-Net: a lightweight multi-receptive-field residual temporal network for 12-lead ECG classification",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1088/2057-1976/aec456"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1088/2057-1976/aec456"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7236757117"
+        ]
+      },
+      "observation_ids": [
+        "obs-6c696d48d99240adbdf5"
+      ],
+      "record_id": "cbx-fd45c86287040ba4",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
