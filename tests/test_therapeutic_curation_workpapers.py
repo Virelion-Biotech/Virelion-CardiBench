@@ -1,4 +1,5 @@
 import csv
+import hashlib
 import json
 
 import pytest
@@ -87,9 +88,12 @@ def test_completed_workpaper_requires_two_distinct_reviewers_and_adjudication(tm
     with path.open("r", encoding="utf-8", newline="") as handle:
         rows = list(csv.DictReader(handle))
     row = rows[0]
+    snapshot = output / "source.bin"
+    snapshot.write_bytes(b"frozen public source fixture")
     row.update({field: "not_reported" for field in REQUIRED_FOR_ADJUDICATION})
     row.update({
-        "source_file_sha256": "a" * 64,
+        "source_snapshot_path": "source.bin",
+        "source_file_sha256": hashlib.sha256(snapshot.read_bytes()).hexdigest(),
         "source_locator_type": "page",
         "source_locator": "Page 4, Results",
         "source_quote": "Exact short quotation verified in the downloaded source.",
@@ -127,9 +131,12 @@ def test_workpaper_validator_fails_closed(tmp_path, changes, expected):
 
     with path.open("r", encoding="utf-8", newline="") as handle:
         row = next(csv.DictReader(handle))
+    snapshot = output / "source.bin"
+    snapshot.write_bytes(b"frozen public source fixture")
     row.update({field: "not_reported" for field in REQUIRED_FOR_ADJUDICATION})
     row.update({
-        "source_file_sha256": "b" * 64,
+        "source_snapshot_path": "source.bin",
+        "source_file_sha256": hashlib.sha256(snapshot.read_bytes()).hexdigest(),
         "source_locator_type": "page",
         "source_locator": "Page 4",
         "source_quote": "Exact source quotation checked by reviewer.",
@@ -142,7 +149,10 @@ def test_workpaper_validator_fails_closed(tmp_path, changes, expected):
         "adjudication_rationale": "Primary source checked.",
         "curation_status": "primary_source_adjudicated",
     })
-    row.update(changes)
+    if changes.get("source_file_sha256") == "not-a-hash":
+        row.update(changes)
+    else:
+        row.update(changes)
     with path.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=WORKPAPER_FIELDS)
         writer.writeheader()
