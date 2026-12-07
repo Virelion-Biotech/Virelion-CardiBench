@@ -19,9 +19,9 @@ Open `notebooks/colab/Virelion_Therapeutic_Evidence_Curation.ipynb` in Google Co
 1. Checks out the public CardiBench and CardiAtlas repositories and records their commit SHAs.
 2. Resolves every casebook product/evidence reference against the CardiAtlas JSONL bundle.
 3. Creates `therapeutic_evidence_adjudication.csv`, `source_inventory.json` and a preparation report.
-4. Retrieves the linked public source URLs within a 25 MiB per-source limit, where accessible, and stores unchanged snapshots with SHA-256 receipts.
+4. Retrieves the linked public source URLs within a 25 MiB per-source limit, where accessible, and stores unchanged snapshots in the Colab runtime with SHA-256 receipts.
 5. Adds snapshot paths and hashes to the workpaper and runs the fail-closed workpaper validator.
-6. Exports stage-specific and final ZIP bundles containing the inputs, workpapers, source snapshots, retrieval receipts, code and run metadata.
+6. Exports stage-specific and final ZIP bundles containing the inputs, workpapers, retrieval receipts, code and run metadata. Raw source snapshots are excluded from shared ZIPs by default; they remain in the active Colab runtime for review. Public accessibility is not a redistribution licence.
 
 The notebook is CPU-only. It does not require private patient datasets or a GPU. Source access may be rate-limited or blocked; failures are recorded and must be resolved rather than silently bypassed.
 
@@ -49,6 +49,12 @@ python scripts/prepare_therapeutic_curation.py \
 The validator checks that the source snapshot exists and its bytes match the supplied SHA-256, an exact locator and quotation are recorded, two distinct reviewers have recorded decisions, an adjudicator has documented the outcome, the endpoint/design fields are populated, and a risk-of-bias assessment or explicit rationale is supplied.
 
 A successful workpaper validation is only eligibility for a **second-stage manual benchmark review**. The code deliberately returns `ready_for_benchmark_admission: false`. It does not generate or admit therapeutic benchmark records.
+
+## Source access and reuse
+
+The linked source set contains different rights states. PubMed records show that PMID 29803986 (CardiAMP-HF design) is not open access and has no PMC full text; PMID 41774093 (ProtheraCytes HRQoL, 2026) is under exclusive Springer licence and has no PMC full text; PMID 37952030 (ProtheraCytes potency assay) is available through PMC under CC BY 4.0, subject to attribution and third-party-material exclusions. Trial registry records, SEC filings and company presentations have their own source-specific conditions.
+
+The notebook therefore never assumes that a public URL is permission to redistribute the file. Raw snapshots are kept in the current Colab runtime for source checking and are excluded from the shared ZIP. The ZIP retains URLs, retrieval receipts, source hashes, source locators and workpaper fields so each reviewer can retrieve the source independently. Share a raw source only after checking its actual licence and the rights in any third-party figures/tables.
 
 ## Required human review
 
