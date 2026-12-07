@@ -37,7 +37,7 @@ WORKPAPER_FIELDS = [
 REVIEW_DECISIONS = {"agree", "disagree", "not_assessed"}
 ADJUDICATION_DECISIONS = {"include", "exclude", "hold"}
 REQUIRED_FOR_ADJUDICATION = (
-    "source_file_sha256", "source_locator_type", "source_locator",
+    "source_snapshot_path", "source_file_sha256", "source_locator_type", "source_locator",
     "source_quote", "reviewer_1_id", "reviewer_1_decision",
     "reviewer_2_id", "reviewer_2_decision", "adjudicator_id",
     "adjudication_decision", "adjudication_rationale",
@@ -263,27 +263,39 @@ def validate_adjudication_workpaper(path: Path) -> dict[str, Any]:
         if missing:
             blockers.append(f"{label}: missing " + ", ".join(missing))
             continue
+
+        row_blockers: list[str] = []
         digest = row["source_file_sha256"].lower()
         if len(digest) != 64 or any(c not in "0123456789abcdef" for c in digest):
-            blockers.append(f"{label}: source_file_sha256 is not valid SHA-256")
+            row_blockers.append(f"{label}: source_file_sha256 is not valid SHA-256")
+        else:
+            snapshot = path.parent / row["source_snapshot_path"]
+            if not snapshot.is_file():
+                row_blockers.append(f"{label}: source snapshot file does not exist")
+            elif _sha256(snapshot) != digest:
+                row_blockers.append(f"{label}: source snapshot SHA-256 does not match receipt")
         if row["reviewer_1_decision"] not in REVIEW_DECISIONS:
-            blockers.append(f"{label}: invalid reviewer_1_decision")
+            row_blockers.append(f"{label}: invalid reviewer_1_decision")
         if row["reviewer_2_decision"] not in REVIEW_DECISIONS:
-            blockers.append(f"{label}: invalid reviewer_2_decision")
+            row_blockers.append(f"{label}: invalid reviewer_2_decision")
         if row["reviewer_1_id"] == row["reviewer_2_id"]:
-            blockers.append(f"{label}: independent reviewers must be distinct")
+            row_blockers.append(f"{label}: independent reviewers must be distinct")
         if row["adjudication_decision"] not in ADJUDICATION_DECISIONS:
-            blockers.append(f"{label}: invalid adjudication_decision")
+            row_blockers.append(f"{label}: invalid adjudication_decision")
         if row["adjudication_decision"] == "include" and (
             row["reviewer_1_decision"] != "agree"
             or row["reviewer_2_decision"] != "agree"
         ):
-            blockers.append(f"{label}: include requires both reviewers to agree")
+            row_blockers.append(f"{label}: include requires both reviewers to agree")
         if row["curation_status"] != "primary_source_adjudicated":
-            blockers.append(f"{label}: curation_status is not primary_source_adjudicated")
+            row_blockers.append(f"{label}: curation_status is not primary_source_adjudicated")
         if row["source_locator_type"] not in {"page", "section", "table", "figure", "supplement", "registry_field"}:
-            blockers.append(f"{label}: source_locator_type is not a recognized exact locator")
-        if not missing and len(blockers) == 0:
+            row_blockers.append(f"{label}: source_locator_type is not a recognized exact locator")
+        if row["risk_of_bias"].strip().lower() in {"", "not_assessed", "pending"}:
+            row_blockers.append(f"{label}: risk_of_bias must be assessed or explicitly declared not assessable with rationale")
+        if row_blockers:
+            blockers.extend(row_blockers)
+        else:
             ready_rows += 1
 
     return {
@@ -292,7 +304,7 @@ def validate_adjudication_workpaper(path: Path) -> dict[str, Any]:
         "rows": len(rows),
         "rows_passing_workpaper_checks": ready_rows,
         "blockers": blockers,
-        "next_gate": "A second-stage reviewer must verify endpoint comparability, study-family grouping, biological denominators, and risk of bias before a benchmark manifest is created.",
+        "next_gate": "An independent second-stage reviewer must verify endpoint comparability, study-family grouping, biological denominators, and risk of bias before a benchmark manifest is created.",
     }
 
 
