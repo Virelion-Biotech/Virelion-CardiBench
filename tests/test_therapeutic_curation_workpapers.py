@@ -1,8 +1,13 @@
 import csv
 import hashlib
 import json
+import sys
+from pathlib import Path
 
 import pytest
+
+# The package is installed from src/, while this test exercises a repository script.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from scripts.prepare_therapeutic_curation import (
     REQUIRED_FOR_ADJUDICATION,
@@ -104,6 +109,7 @@ def test_completed_workpaper_requires_two_distinct_reviewers_and_adjudication(tm
         "adjudicator_id": "adjudicator",
         "adjudication_decision": "include",
         "adjudication_rationale": "Primary source and endpoint hierarchy checked.",
+        "risk_of_bias": "Some concerns: open-label study with an incomplete outcome subset.",
         "curation_status": "primary_source_adjudicated",
     })
     with path.open("w", encoding="utf-8", newline="") as handle:
@@ -147,12 +153,10 @@ def test_workpaper_validator_fails_closed(tmp_path, changes, expected):
         "adjudicator_id": "adjudicator",
         "adjudication_decision": "include",
         "adjudication_rationale": "Primary source checked.",
+        "risk_of_bias": "Some concerns: outcome reporting is incomplete.",
         "curation_status": "primary_source_adjudicated",
     })
-    if changes.get("source_file_sha256") == "not-a-hash":
-        row.update(changes)
-    else:
-        row.update(changes)
+    row.update(changes)
     with path.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=WORKPAPER_FIELDS)
         writer.writeheader()
