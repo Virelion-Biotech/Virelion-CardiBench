@@ -189,3 +189,39 @@ def test_colab_notebook_is_valid_json_and_python_code_cells_compile():
     assert code_cells
     for number, cell in enumerate(code_cells, 1):
         compile("".join(cell["source"]), f"colab_cell_{number}", "exec")
+
+
+
+def test_rejects_source_snapshot_path_traversal(tmp_path):
+    casebook, bundle = _inputs(tmp_path)
+    output = tmp_path / "workpapers"
+    prepare_workpapers(casebook, bundle, output)
+    path = output / "therapeutic_evidence_adjudication.csv"
+
+    with path.open("r", encoding="utf-8", newline="") as handle:
+        row = next(csv.DictReader(handle))
+    row.update({field: "not_reported" for field in REQUIRED_FOR_ADJUDICATION})
+    row.update({
+        "source_snapshot_path": "../outside.bin",
+        "source_file_sha256": "c" * 64,
+        "source_locator_type": "page",
+        "source_locator": "Page 1",
+        "source_quote": "Exact source quotation.",
+        "reviewer_1_id": "reviewer-one",
+        "reviewer_1_decision": "agree",
+        "reviewer_2_id": "reviewer-two",
+        "reviewer_2_decision": "agree",
+        "adjudicator_id": "adjudicator",
+        "adjudication_decision": "include",
+        "adjudication_rationale": "Primary source checked.",
+        "risk_of_bias": "Some concerns: attrition and lack of blinding.",
+        "curation_status": "primary_source_adjudicated",
+    })
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=WORKPAPER_FIELDS)
+        writer.writeheader()
+        writer.writerow(row)
+
+    result = validate_adjudication_workpaper(path)
+    assert result["status"] == "blocked"
+    assert any("source snapshot path escapes" in message for message in result["blockers"])
