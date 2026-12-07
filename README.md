@@ -21,6 +21,10 @@ Evidence and limits: [repository report](SCIENTIFIC_AUDIT_2026-10-09.md). The [o
 
 A new curation-first specification is available at [`benchmarks/therapeutic_products/cardiac_regeneration_casebook.v1.json`](benchmarks/therapeutic_products/cardiac_regeneration_casebook.v1.json). It defines evidence questions and interpretation safeguards for CardiAMP, ProtheraCytes and SGT-501. It intentionally contains no unadjudicated clinical efficacy values. Curators must attach primary sources, analysis populations, endpoint definitions and provenance before scoring.
 
+## Therapeutic evidence adjudication workflow
+
+The [human-review curation protocol](docs/THERAPEUTIC_EVIDENCE_CURATION.md) and [Colab notebook](notebooks/colab/Virelion_Therapeutic_Evidence_Curation.ipynb) prepare a source-hashed workpaper for the existing CardiAMP, ProtheraCytes and SGT-501 casebook entries. The workflow is CPU-only and uses public sources. It requires two independent reviewers and a named adjudicator, preserves `not_reported` values, and never auto-admits records or ranks candidates. A successful workpaper check only permits second-stage manual benchmark review.
+
 ## What it contains
 
 - Metadata-first dataset and sample registries.
