@@ -42,10 +42,12 @@ REQUIRED_FOR_ADJUDICATION = (
     "reviewer_2_id", "reviewer_2_decision", "adjudicator_id",
     "adjudication_decision", "adjudication_rationale",
     "study_id", "study_family_id", "species", "model_system",
-    "biological_unit", "n_total", "analysis_population", "intervention",
-    "comparator", "endpoint_role", "endpoint_name", "endpoint_definition",
-    "endpoint_timepoint", "effect_estimate", "uncertainty", "adverse_events",
-    "risk_of_bias",
+    "biological_unit", "n_total", "n_per_arm", "analysis_population",
+    "intervention", "comparator", "dose_route_timing", "endpoint_role",
+    "endpoint_name", "endpoint_definition", "endpoint_timepoint",
+    "effect_estimate", "effect_units", "uncertainty", "p_value",
+    "multiplicity_handling", "missing_data", "adverse_events",
+    "risk_of_bias", "limitations",
 )
 
 
@@ -269,11 +271,17 @@ def validate_adjudication_workpaper(path: Path) -> dict[str, Any]:
         if len(digest) != 64 or any(c not in "0123456789abcdef" for c in digest):
             row_blockers.append(f"{label}: source_file_sha256 is not valid SHA-256")
         else:
-            snapshot = path.parent / row["source_snapshot_path"]
-            if not snapshot.is_file():
-                row_blockers.append(f"{label}: source snapshot file does not exist")
-            elif _sha256(snapshot) != digest:
-                row_blockers.append(f"{label}: source snapshot SHA-256 does not match receipt")
+            workpaper_root = path.parent.resolve()
+            snapshot = (workpaper_root / row["source_snapshot_path"]).resolve()
+            try:
+                snapshot.relative_to(workpaper_root)
+            except ValueError:
+                row_blockers.append(f"{label}: source snapshot path escapes the workpaper directory")
+            else:
+                if not snapshot.is_file():
+                    row_blockers.append(f"{label}: source snapshot file does not exist")
+                elif _sha256(snapshot) != digest:
+                    row_blockers.append(f"{label}: source snapshot SHA-256 does not match receipt")
         if row["reviewer_1_decision"] not in REVIEW_DECISIONS:
             row_blockers.append(f"{label}: invalid reviewer_1_decision")
         if row["reviewer_2_decision"] not in REVIEW_DECISIONS:
@@ -291,8 +299,11 @@ def validate_adjudication_workpaper(path: Path) -> dict[str, Any]:
             row_blockers.append(f"{label}: curation_status is not primary_source_adjudicated")
         if row["source_locator_type"] not in {"page", "section", "table", "figure", "supplement", "registry_field"}:
             row_blockers.append(f"{label}: source_locator_type is not a recognized exact locator")
-        if row["risk_of_bias"].strip().lower() in {"", "not_assessed", "pending"}:
+        risk_label = row["risk_of_bias"].strip().lower()
+        if risk_label in {"", "not_assessed", "not_reported", "pending"}:
             row_blockers.append(f"{label}: risk_of_bias must be assessed or explicitly declared not assessable with rationale")
+        if risk_label in {"not_assessable", "not assessable"} and row["limitations"].strip().lower() in {"", "not_reported", "not_assessed"}:
+            row_blockers.append(f"{label}: a not-assessable risk-of-bias decision requires a rationale in limitations")
         if row_blockers:
             blockers.extend(row_blockers)
         else:
