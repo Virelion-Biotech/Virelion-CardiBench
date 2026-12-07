@@ -175,3 +175,17 @@ def test_rejects_unlinked_or_missing_evidence_ids(tmp_path):
 
     with pytest.raises(ValueError, match="evidence refs are not linked from product"):
         prepare_workpapers(casebook, bundle, tmp_path / "out")
+
+
+def test_colab_notebook_is_valid_json_and_python_code_cells_compile():
+    notebook_path = (
+        Path(__file__).resolve().parents[1]
+        / "notebooks/colab/Virelion_Therapeutic_Evidence_Curation.ipynb"
+    )
+    notebook = json.loads(notebook_path.read_text(encoding="utf-8"))
+    assert notebook["nbformat"] == 4
+    assert isinstance(notebook.get("cells"), list)
+    code_cells = [cell for cell in notebook["cells"] if cell.get("cell_type") == "code"]
+    assert code_cells
+    for number, cell in enumerate(code_cells, 1):
+        compile("".join(cell["source"]), f"colab_cell_{number}", "exec")
