@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:52:36.672450+00:00",
+  "generated_at": "2026-12-16T01:20:45.439617+00:00",
   "links": [],
   "records": [
     {
@@ -1527,6 +1527,32 @@
       "record_type": "dataset",
       "sources": [
         "geo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Artificial neural network prediction and response surface analysis of heat transfer and hemodynamic characteristics of MHD Ellis Fe3O4\u2013Au hybrid nanofluid flow through a porous stenosed artery",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.3389/fphy.2026.1974936"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.3389/fphy.2026.1974936"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7251704945"
+        ]
+      },
+      "observation_ids": [
+        "obs-9479b1896b37a16cd83a"
+      ],
+      "record_id": "cbx-02659b24fc796224",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
@@ -3133,6 +3159,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Replication code for: Thoracoabdominal aortic-to-brain vascular homology and a safety-constrained clinical agent for intracranial aneurysm decision support",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262675"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262675"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262675"
+        ]
+      },
+      "observation_ids": [
+        "obs-f1703d98d3ed7c7f614b"
+      ],
+      "record_id": "cbx-05b53ab7f6e6447e",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Yoga Based Psychotherapy Group Feasibility and Efficacy Study",
       "evidence_state": "observed",
       "identifiers": {
@@ -3364,6 +3416,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Erdafitinib in Treating Patients With Relapsed or Refractory Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With FGFR Mutations (A Pediatric MATCH Treatment Trial)",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT03210714"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT03210714"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT03210714"
+        ]
+      },
+      "observation_ids": [
+        "obs-f45622a3752036437b7b"
+      ],
+      "record_id": "cbx-0635bd916cf0f598",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -3686,6 +3764,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Transcriptome profiling of human AC16 cardiomyocytes under high glucose and high glucose plus salvianolic acid B treatment",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1575705"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1575705"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1575705"
+        ]
+      },
+      "observation_ids": [
+        "obs-fccc3a96e846a22d62d0"
+      ],
+      "record_id": "cbx-069a56274ca655d2",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Assessment of Left Atrial Mechanical Function With a True 3D Ultrasouns Arry and Comparison With the Transthoracic and Transesophageal Echocardiography",
       "evidence_state": "observed",
       "identifiers": {
@@ -3760,6 +3864,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Organ-Specific Endothelial Translatome Profiling Identifies Serpine1 as Therapeutic Target in Heart Failure with Preserved Ejection",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1570880"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1570880"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1570880"
+        ]
+      },
+      "observation_ids": [
+        "obs-d288a04ceedcd0f863a1"
+      ],
+      "record_id": "cbx-06cfab5b031824a0",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
       ]
     },
     {
@@ -5655,7 +5785,8 @@
         "Illumina NovaSeq 6000 paired end sequencing of SAMD00850416",
         "Illumina NovaSeq 6000 paired end sequencing of SAMD00850417",
         "Illumina NovaSeq 6000 paired end sequencing of SAMD00850418",
-        "Illumina NovaSeq 6000 paired end sequencing of SAMD00850419"
+        "Illumina NovaSeq 6000 paired end sequencing of SAMD00850419",
+        "Bulk RNA Sequencing of Cardiac Tissue from Endothelial-Specific CXADR Knockout Mice in an LPS-Induced Sepsis Model"
       ],
       "canonical_name": "Illumina NovaSeq 6000 paired end sequencing of SAMD00850411",
       "evidence_state": "observed",
@@ -5680,8 +5811,9 @@
           "identifier_type": "bioproject",
           "identifier_value": "PRJDB19731"
         },
-        "observation_count": 9,
+        "observation_count": 10,
         "source_record_ids": [
+          "bioproject:PRJDB19731",
           "sra:48515889",
           "sra:48515890",
           "sra:48515891",
@@ -5696,6 +5828,7 @@
       "observation_ids": [
         "obs-21ece18a6f2cb5a7c8fa",
         "obs-5a03602a3c2c751d7d6a",
+        "obs-7ac1d27b11dc9be4a7a2",
         "obs-7ef147b1af0dec9084f4",
         "obs-a2641ae037ede9a2f273",
         "obs-bba8d5c461e91b24ca40",
@@ -5707,6 +5840,7 @@
       "record_id": "cbx-0aa8cb7586ec711c",
       "record_type": "dataset",
       "sources": [
+        "bioproject",
         "sra"
       ]
     },
@@ -9572,6 +9706,33 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Transcriptome profiling of human AC16 cardiomyocytes under high glucose and high glucose plus salvianolic acid B treatment",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE358894",
+        "geo": "GSE358894"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE358894"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE358894"
+        ]
+      },
+      "observation_ids": [
+        "obs-407d87c80ff78b13262a"
+      ],
+      "record_id": "cbx-10ed918ffd765162",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "GRANULAR Knowledge Transfer Accelerator Implementation Report",
       "evidence_state": "observed",
       "identifiers": {
@@ -10194,6 +10355,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Simulation data and verification code for Predictive Control of a Two-Wheeled Lift Under Load Uncertainty, Momentum Limits and Recovery Deadlines",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25253766"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25253766"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25253766"
+        ]
+      },
+      "observation_ids": [
+        "obs-7f058275f77bd5f74a62"
+      ],
+      "record_id": "cbx-1203eec411c80870",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -11183,6 +11370,32 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Evaluation of a Training Recommendation Strategy for Trail Runners.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT07374016"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT07374016"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT07374016"
+        ]
+      },
+      "observation_ids": [
+        "obs-be321ff3526ba6f3a9d2"
+      ],
+      "record_id": "cbx-13a0e7960ee57021",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -12928,6 +13141,32 @@
         "obs-89903c31c623df8da5ed"
       ],
       "record_id": "cbx-163c60d923d05fb2",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "High-Dose Ambroxol in GBA1-Related Parkinson",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT06193421"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT06193421"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT06193421"
+        ]
+      },
+      "observation_ids": [
+        "obs-c476dd960ddeb2ef501c"
+      ],
+      "record_id": "cbx-1652b77c88eb6114",
       "record_type": "other",
       "sources": [
         "clinicaltrials"
@@ -14741,6 +14980,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "AutoPulse Compared With Manual Technique for OHCA Patients on Outcome and CPR Process.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT04663009"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT04663009"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT04663009"
+        ]
+      },
+      "observation_ids": [
+        "obs-e696991e64523360b6cb"
+      ],
+      "record_id": "cbx-19edcba32680a6f2",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Timing of Broccoli Sprout Intake to Improve Exercise Performance",
       "evidence_state": "observed",
       "identifiers": {
@@ -15549,7 +15814,9 @@
       ]
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Single-nucleus RNA sequencing of mouse heart tissue following Coxsackievirus A6 infection"
+      ],
       "canonical_name": "Single-nucleus RNA-seq of CVA6-infected wild-type mouse heart A6WD5-2",
       "evidence_state": "observed",
       "identifiers": {
@@ -15561,18 +15828,47 @@
           "identifier_type": "bioproject",
           "identifier_value": "PRJNA1573276"
         },
-        "observation_count": 1,
+        "observation_count": 2,
         "source_record_ids": [
+          "bioproject:PRJNA1573276",
           "sra:SRA2612466"
         ]
       },
       "observation_ids": [
-        "obs-7e5f28050a85d92157fe"
+        "obs-7e5f28050a85d92157fe",
+        "obs-a4a175ba357e2d762a59"
       ],
       "record_id": "cbx-1bba7ddd681b3493",
       "record_type": "dataset",
       "sources": [
+        "bioproject",
         "sra"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "FIGURE 3 in Adustochaete sinensis (Auriculariales, Basidiomycota): a new species from Yunnan, Southwest China, based on morphology and phylogeny",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262985"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262985"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262985"
+        ]
+      },
+      "observation_ids": [
+        "obs-c74eafdb6378dd3c4c7d"
+      ],
+      "record_id": "cbx-1bc0876758ef6ebe",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -18150,6 +18446,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "A Study to Evaluate the Efficacy and Safety of CnU Capsule 750 mg in Patients With Cholesterol Gallstones(GB Stones).",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT07005752"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT07005752"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT07005752"
+        ]
+      },
+      "observation_ids": [
+        "obs-ecd66e0c8b778816ce4b"
+      ],
+      "record_id": "cbx-20862c2aac5e0355",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Translational Approaches to Septic Cardiomyopathy",
       "evidence_state": "observed",
       "identifiers": {
@@ -18483,6 +18805,32 @@
         "obs-2578980de8320bca8271"
       ],
       "record_id": "cbx-210e5ef232b4fa56",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Rehabilitation for Post-COVID-19 Syndrome Through a Supervised Exercise Intervention",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT04718506"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT04718506"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT04718506"
+        ]
+      },
+      "observation_ids": [
+        "obs-88bbf6f7619a80dd7d39"
+      ],
+      "record_id": "cbx-211472a050dae4a3",
       "record_type": "other",
       "sources": [
         "clinicaltrials"
@@ -22143,6 +22491,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Spatiotemporal transcriptomic niches of complement pathway and serine protease inhibitor activation in aging and infection [miRNA-Seq]",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1569055"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1569055"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1569055"
+        ]
+      },
+      "observation_ids": [
+        "obs-882969d7051e9e3d360c"
+      ],
+      "record_id": "cbx-28bc0e45d76161bc",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Feasibility of a Deep Learning-based Algorithm for Non-invasive Assessment of Vulnerable Coronary Plaque",
       "evidence_state": "observed",
       "identifiers": {
@@ -23526,6 +23900,32 @@
       "record_type": "publication",
       "sources": [
         "pubmed"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Improved Bounds and Exact Small-Size Thresholds for Quadratic Sign Probabilities and the Vector Tomaszewski Problem",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262578"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262578"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262578"
+        ]
+      },
+      "observation_ids": [
+        "obs-e701c205c0b6093889af"
+      ],
+      "record_id": "cbx-2b2ba1f4175301c5",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -26537,6 +26937,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Artifact-guided restoration improves visualization of cellular ultrastructure in cryo-FIB-SEM volumes",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.09.765396"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.09.765396"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.09.765396:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-c4569603b48a166506d3"
+      ],
+      "record_id": "cbx-30a866d5dec5a18b",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Reliable prediction of short linear motifs in the human proteome",
       "evidence_state": "observed",
       "identifiers": {
@@ -28866,6 +29292,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Microlejeunea acutifolia Stephani 1896",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262807"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262807"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262807"
+        ]
+      },
+      "observation_ids": [
+        "obs-d6359d307b22373c2226"
+      ],
+      "record_id": "cbx-34de9e5d728e8f52",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "A Study in Healthy Subjects to Investigate Whether Administration of Lucerastat Can Affect Normal Heart Function",
       "evidence_state": "observed",
       "identifiers": {
@@ -29018,6 +29470,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "ENHANCING COMMUNICATIVE COMPETENCE THROUGH GAMIFICATION  AND EDUCATIONAL GAMES",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262422"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262422"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262422"
+        ]
+      },
+      "observation_ids": [
+        "obs-c4de524c2d5538bdfde0"
+      ],
+      "record_id": "cbx-351f5eaa2651d19d",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -29359,6 +29837,32 @@
       "record_type": "dataset",
       "sources": [
         "geo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "TEACHING ENGLISH PREPOSITIONS THROUGH IMAGE SCHEMAS TO NON PHILOLOGY STUDENTS",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262997"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262997"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262997"
+        ]
+      },
+      "observation_ids": [
+        "obs-0c6cdefbb475dacc34b2"
+      ],
+      "record_id": "cbx-3598797a69df5b58",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -30203,6 +30707,32 @@
         "obs-385c1dd80cb6fe346022"
       ],
       "record_id": "cbx-36fcb52072792314",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Telematics Device for Daily Monitoring of Vital Signs in Cancer",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT05650814"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT05650814"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT05650814"
+        ]
+      },
+      "observation_ids": [
+        "obs-35a2dbb0dbd316efd5c7"
+      ],
+      "record_id": "cbx-37021a7b2ca32d20",
       "record_type": "other",
       "sources": [
         "clinicaltrials"
@@ -33688,6 +34218,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "NP-CAK Nanoparticles Suppress HMGB1 Uptake and IRF1/JAK-STAT1 Signaling to Alleviate Macrophage-Mediated Myocardial Infarction",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1572352"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1572352"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1572352"
+        ]
+      },
+      "observation_ids": [
+        "obs-c08f54156928be9e8c6b"
+      ],
+      "record_id": "cbx-3d15818abf6e22a2",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Weak elastic mismatch generates a one-sided long-wave branch of spatially neutral crack-path modes in a bonded layer \u2014 Data and code",
       "evidence_state": "observed",
       "identifiers": {
@@ -34685,6 +35241,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Apnea Positive Pressure Long-Term Efficacy Study",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT00051363"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT00051363"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT00051363"
+        ]
+      },
+      "observation_ids": [
+        "obs-0a2bc46fe5776e86a35d"
+      ],
+      "record_id": "cbx-3ef1b2b7695a6c14",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Recursive Pixel Partitioning and Multi-Stream Deep Learning for Annotation-Efficient Lung Disease Classification",
       "evidence_state": "observed",
       "identifiers": {
@@ -35365,6 +35947,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Aprendizagem Baseada em Projetos no Ensino de Log\u00edstica: Uma An\u00e1lise Aplicada \u00e0 Disciplina de Gest\u00e3o de Transportes e Infraestrutura no Ensino Superior",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262191"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262191"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262191"
+        ]
+      },
+      "observation_ids": [
+        "obs-d664f4120f0709cfcb06"
+      ],
+      "record_id": "cbx-402fd0eeb9f897d6",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -36141,6 +36749,32 @@
       "record_type": "publication",
       "sources": [
         "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "FIGURE 2 in Adustochaete sinensis (Auriculariales, Basidiomycota): a new species from Yunnan, Southwest China, based on morphology and phylogeny",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262974"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262974"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262974"
+        ]
+      },
+      "observation_ids": [
+        "obs-86c87fbf8d1c6225718b"
+      ],
+      "record_id": "cbx-41c5c8e43575b25f",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -43301,6 +43935,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Cololejeunea verwimpii Tixier 1995",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262765"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262765"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262765"
+        ]
+      },
+      "observation_ids": [
+        "obs-c8e836c1fc4ea097dc66"
+      ],
+      "record_id": "cbx-4e8d1aa63ec20b56",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "DAPNet: a decoupled adaptive prototyping network for few-shot medical image segmentation",
       "evidence_state": "observed",
       "identifiers": {
@@ -43456,6 +44116,32 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Evaluating Temporal Genomic Data for Detecting and Characterizing Balancing Selection",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.12.766181"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.12.766181"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.12.766181:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-5318153bd6ab9b930d2f"
+      ],
+      "record_id": "cbx-4ede845c7e19c9bb",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
       ]
     },
     {
@@ -44084,6 +44770,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Dataset from \"The Influence of Atmospheric Rivers on Ice Jams and Ice-related Floods in Eastern North America\"",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262779"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262779"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262779"
+        ]
+      },
+      "observation_ids": [
+        "obs-f63afddf45fc6a74fe96"
+      ],
+      "record_id": "cbx-50658d6e55b11f9d",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -44732,6 +45444,32 @@
         "obs-bace6af29eaf1d24e170"
       ],
       "record_id": "cbx-51990f91d242352e",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Evaluation Cardiac Function With Echo and BNP in Obstetrical Patients With/Without Cardiac Disease",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT00759733"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT00759733"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT00759733"
+        ]
+      },
+      "observation_ids": [
+        "obs-92dcd070e4b19f269fda"
+      ],
+      "record_id": "cbx-519dba9c6a3e08b6",
       "record_type": "other",
       "sources": [
         "clinicaltrials"
@@ -45528,7 +46266,7 @@
     },
     {
       "aliases": [],
-      "canonical_name": "CFIAFB20250103_S.enterica",
+      "canonical_name": "CFIAFB20250129_S.enterica",
       "evidence_state": "observed",
       "identifiers": {
         "bioproject": "PRJNA417863",
@@ -50251,6 +50989,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Adrenergic nerve fibers are depleted in adenomyosis myometrium",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.16.26368015"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.16.26368015"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.11.16.26368015:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-1d887fef5ebf4d913b79"
+      ],
+      "record_id": "cbx-5bee013e16225c05",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "A Verified Gene-Model Reference Set for Multi-Host Flavor-Trait Engineering: Dataset Descriptor for 7,873 Accepted Host Gene Models",
       "evidence_state": "observed",
       "identifiers": {
@@ -52212,6 +52976,34 @@
     },
     {
       "aliases": [],
+      "canonical_name": "A Phase 2 Efficacy and Safety Study of the Tolvaptan Tablets in Patients With Non-hypovolemic Non-acute Hyponatremia",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT00664014"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT00664014"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT00664014"
+        ]
+      },
+      "observation_ids": [
+        "obs-70c961f003792958da34"
+      ],
+      "record_id": "cbx-5f28d34cf7b81e71",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [
+        "Forecasting viral antigenic evolution from phylogenetic trees"
+      ],
       "canonical_name": "Forecasting viral evolution from phylogenetic trees",
       "evidence_state": "observed",
       "identifiers": {
@@ -52222,13 +53014,15 @@
           "identifier_type": "doi",
           "identifier_value": "10.64898/2026.08.27.741102"
         },
-        "observation_count": 1,
+        "observation_count": 2,
         "source_record_ids": [
-          "biorxiv:10.64898/2026.08.27.741102:1"
+          "biorxiv:10.64898/2026.08.27.741102:1",
+          "biorxiv:10.64898/2026.08.27.741102:2"
         ]
       },
       "observation_ids": [
-        "obs-18a978b488274098d826"
+        "obs-18a978b488274098d826",
+        "obs-a8b99ee183d18a236579"
       ],
       "record_id": "cbx-5f293bc3daccf9e4",
       "record_type": "publication",
@@ -52529,6 +53323,32 @@
       "record_type": "dataset",
       "sources": [
         "geo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "FIGURE 1 in Ceratocystis quercina sp. nov. (Ceratocystidaceae) from Quercus mongolica in South Korea",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25263125"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25263125"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25263125"
+        ]
+      },
+      "observation_ids": [
+        "obs-ba62dd0b6c86ddbdc883"
+      ],
+      "record_id": "cbx-5f898532232bca12",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -52927,6 +53747,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Hormone therapy attenuates menopause-related impairments in motor cortical spike-timing-dependent plasticity",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.12.765850"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.12.765850"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.12.765850:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-41723679b644809357a2"
+      ],
+      "record_id": "cbx-608717157c91507d",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "BOSHLANG'ICH SINFLARDA HAMKORLIKNI TAHLIL QILISHDA VIDEO TOPISHMOQ VA VENN DIAGRAMMASIDAN FOYDALANISH",
       "evidence_state": "observed",
       "identifiers": {
@@ -53262,6 +54108,32 @@
       "record_type": "dataset",
       "sources": [
         "geo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "A barrier to biventricular repair: An NRG1+ fibroblast and non-canonical collagen program in endocardial fibroelastosis",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1565252"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1565252"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1565252"
+        ]
+      },
+      "observation_ids": [
+        "obs-d490662aec08b73cad2b"
+      ],
+      "record_id": "cbx-612b207012297143",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
       ]
     },
     {
@@ -53938,6 +54810,38 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [
+        "Comparative transcriptomic analysis of pigmentation-associated tissues in adult Octopus minor"
+      ],
+      "canonical_name": "RNA sequencing of adult Octopus minor heart muscle",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1578639",
+        "sra": "SRA2621171"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1578639"
+        },
+        "observation_count": 2,
+        "source_record_ids": [
+          "bioproject:PRJNA1578639",
+          "sra:SRA2621171"
+        ]
+      },
+      "observation_ids": [
+        "obs-3ea3d218c17d3b3891c6",
+        "obs-f97083f8d6b0f70e2b1e"
+      ],
+      "record_id": "cbx-622259db86bd6690",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject",
+        "sra"
       ]
     },
     {
@@ -56634,6 +57538,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "the Effectiveness of Therapeutic Virtual Reality Versus Pharmacological Sedation on Pain and Anxiety During Interventional Cardiology Procedures",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT05588232"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT05588232"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT05588232"
+        ]
+      },
+      "observation_ids": [
+        "obs-869e2d45460cd8d399d5"
+      ],
+      "record_id": "cbx-66ff431d0443f316",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "The immune phenotype of circulating tumor cells: from escape mechanisms to immunotherapy navigation",
       "evidence_state": "observed",
       "identifiers": {
@@ -57467,6 +58397,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Aging Lymph Node Stromal Cells Shape the Fate of Cardiac Allografts",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1567065"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1567065"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1567065"
+        ]
+      },
+      "observation_ids": [
+        "obs-cd578dee5e02656e0243"
+      ],
+      "record_id": "cbx-684b9b9c367ef99c",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
       ]
     },
     {
@@ -60086,6 +61042,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Monocyte HLA-DR and stimulated whole-blood TNF in sepsis: what paired immune monitoring adds and how to test it",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.3389/fimmu.2026.2053930"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.3389/fimmu.2026.2053930"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7252119979"
+        ]
+      },
+      "observation_ids": [
+        "obs-d0614a2a61c5a6f2bd54"
+      ],
+      "record_id": "cbx-6d3d6501d1c16169",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Cultivating Resilience: Urban Agriculture and Vertical Farming for Food, Health, and Environment \u2013 A Systematic Review",
       "evidence_state": "observed",
       "identifiers": {
@@ -60731,6 +61713,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Intraoperative arterial blood pressure waveform morphology variability is associated with acute kidney injury after cardiac surgery",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1101/2025.10.12.25337819"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1101/2025.10.12.25337819"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.1101/2025.10.12.25337819:2"
+        ]
+      },
+      "observation_ids": [
+        "obs-ca56b9995b874e3212ba"
+      ],
+      "record_id": "cbx-6de181f74b394ffc",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "TEACHERS' EXPERIENCES IN IMPLEMENTING INCLUSIVE EDUCATION: BASIS FOR AN ENHANCED SCHOOL SUPPORT PROGRAM",
       "evidence_state": "observed",
       "identifiers": {
@@ -61251,6 +62259,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Learning After Generative AI Is Removed: Data and Analysis Code for a Systematic Review and Meta-Analysis",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25261366"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25261366"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25261366"
+        ]
+      },
+      "observation_ids": [
+        "obs-390032a5230c54518101"
+      ],
+      "record_id": "cbx-6f21556497cf1d52",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Desmoplakin Haploinsufficiency Underlies Cell-Cell Adhesion Failure in DSP Cardiomyopathy and is Rescued by Transcriptional Activation [Heart]",
       "evidence_state": "observed",
       "identifiers": {
@@ -61484,6 +62518,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Proteomic Profiling of Coronary Thrombus in Acute Myocardial Infarction",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT03731884"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT03731884"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT03731884"
+        ]
+      },
+      "observation_ids": [
+        "obs-5c107cb42ec951818226"
+      ],
+      "record_id": "cbx-6f77ad378b8d9dc7",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -72144,6 +73204,33 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Human iPSC-CM RNA-seq: Control (Ctl), uninfected, replicate 1",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1578611",
+        "sra": "SRA2621148"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1578611"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "sra:SRA2621148"
+        ]
+      },
+      "observation_ids": [
+        "obs-9d423dd9ec3bf99d5faf"
+      ],
+      "record_id": "cbx-83389f615c5f33c0",
+      "record_type": "dataset",
+      "sources": [
+        "sra"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "An Efficient Branch-and-Bound Algorithm for Exact Clustering via Relational Decisions",
       "evidence_state": "observed",
       "identifiers": {
@@ -74285,6 +75372,33 @@
     },
     {
       "aliases": [],
+      "canonical_name": "PD-L1 Blueprint AI: Validation of an AI-powered PD-L1 scoring algorithm agreement with the IASLC Blueprint Phase 2B study consensus.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1016/j.jtho.2026.106302",
+        "pmid": "43186730"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1016/j.jtho.2026.106302"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "pubmed:43186730"
+        ]
+      },
+      "observation_ids": [
+        "obs-9fff4c65c9ef69d9ab85"
+      ],
+      "record_id": "cbx-86b87724dab6cbde",
+      "record_type": "publication",
+      "sources": [
+        "pubmed"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "GSM9289474: Rat 21-L1; Rattus norvegicus; RNA-Seq",
       "evidence_state": "observed",
       "identifiers": {
@@ -74912,6 +76026,32 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Sacral Erector Spinae Plane Block in Transurethral Prostate Resection Surgery",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT06962085"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT06962085"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT06962085"
+        ]
+      },
+      "observation_ids": [
+        "obs-b546c68a369848631599"
+      ],
+      "record_id": "cbx-87e1dc82b756718f",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -78718,6 +79858,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Effects of Vitamin D and Omega-3 on Cerebrovascular Disease",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT04070833"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT04070833"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT04070833"
+        ]
+      },
+      "observation_ids": [
+        "obs-886bd127fe1e7859d6c9"
+      ],
+      "record_id": "cbx-8f139715497554e1",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Amiodarone for the Prevention of Reperfusion Ventricular Fibrillation",
       "evidence_state": "observed",
       "identifiers": {
@@ -79550,6 +80716,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Thapsigargin induces antiviral responses in non-infected cells and limits human metapneumovirus spread",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1568016"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1568016"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1568016"
+        ]
+      },
+      "observation_ids": [
+        "obs-146d27b6ddcb2ef81231"
+      ],
+      "record_id": "cbx-9059189f6339370d",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Examining the Feasibility of Implementing a Hypertension Storytelling Intervention Among African Americans",
       "evidence_state": "observed",
       "identifiers": {
@@ -80094,6 +81286,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Regulatory BCells in Systemic Lupus Erythematosus",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT03178721"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT03178721"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT03178721"
+        ]
+      },
+      "observation_ids": [
+        "obs-35c3ea363abf40c7f8af"
+      ],
+      "record_id": "cbx-90fa43f395b7ea72",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -81233,6 +82451,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Polarized Canine Liver Organoid Monolayers Capture Features of Western Diet-Induced Hepatic Metabolic Reprogramming Across Transcriptomic, Lipidomic, and Biogenic Amine Signatures",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.11.766030"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.11.766030"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.11.766030:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-a4a5cc16c308580cbc74"
+      ],
+      "record_id": "cbx-938a729564f70e4b",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
       ]
     },
     {
@@ -84073,6 +85317,32 @@
       "record_type": "publication",
       "sources": [
         "crossref"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Silent calibration drift in a frozen mortality prediction model after lung cancer surgery: a decade-long audit and an operational monitoring framework",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1186/s41512-026-00250-x"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1186/s41512-026-00250-x"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7211926431"
+        ]
+      },
+      "observation_ids": [
+        "obs-d57fb9d5d6f8bc38f30d"
+      ],
+      "record_id": "cbx-976acc359e1426f3",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
@@ -87639,6 +88909,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Cerebellar transcranial AC stimulation produces frequency and phase-dependent changes in Purkinje cell complex spike waveform",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.12.766205"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.12.766205"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.12.766205:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-3deba82f7a7936542089"
+      ],
+      "record_id": "cbx-9deb007ad37959f2",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Artificial intelligence virtual organoid extracellular vesicles (AIVO-EVs)",
       "evidence_state": "observed",
       "identifiers": {
@@ -87762,6 +89058,32 @@
         "obs-c2b0aefd227068a78de4"
       ],
       "record_id": "cbx-9e906a05bcd4b900",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Multicenter Randomized Controlled Trial (RCT) and Efficacy Evaluation System Study on Surgical Innovation Strategies for Neonatal Complex Congenital Heart Disease",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT07363538"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT07363538"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT07363538"
+        ]
+      },
+      "observation_ids": [
+        "obs-8d7ec53ba27f58b9c3f8"
+      ],
+      "record_id": "cbx-9ea3633bde838d77",
       "record_type": "other",
       "sources": [
         "clinicaltrials"
@@ -88025,6 +89347,32 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Human Activity Recognition Based on Wrist PPG and Accelerometer Spectrograms with a Lightweight 2D CNN",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.32604/cmes.2027.094626"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.32604/cmes.2027.094626"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7203555389"
+        ]
+      },
+      "observation_ids": [
+        "obs-7510d407e8683721d6e7"
+      ],
+      "record_id": "cbx-9f0918f4c84356d2",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
@@ -89195,7 +90543,8 @@
         "Illumina NovaSeq 6000 paired end sequencing of SAMD00850367",
         "Illumina NovaSeq 6000 paired end sequencing of SAMD00850368",
         "Illumina NovaSeq 6000 paired end sequencing of SAMD00850369",
-        "Illumina NovaSeq 6000 paired end sequencing of SAMD00850370"
+        "Illumina NovaSeq 6000 paired end sequencing of SAMD00850370",
+        "Bulk RNA Sequencing of Cardiac Tissue from Endothelial-Specific CXADR Knockout Mice"
       ],
       "canonical_name": "Illumina NovaSeq 6000 paired end sequencing of SAMD00850365",
       "evidence_state": "observed",
@@ -89217,8 +90566,9 @@
           "identifier_type": "bioproject",
           "identifier_value": "PRJDB19730"
         },
-        "observation_count": 6,
+        "observation_count": 7,
         "source_record_ids": [
+          "bioproject:PRJDB19730",
           "sra:48515198",
           "sra:48515199",
           "sra:48515200",
@@ -89230,6 +90580,7 @@
       "observation_ids": [
         "obs-165cb106b9c0fbf2d629",
         "obs-331caab0c93b6e31702c",
+        "obs-5e4bb6a4f19bb35beab0",
         "obs-a40283cd4290b2c55678",
         "obs-a7498c816101f90c435f",
         "obs-d04dd183889c11959480",
@@ -89238,6 +90589,7 @@
       "record_id": "cbx-a0ff470c2aaca6c2",
       "record_type": "dataset",
       "sources": [
+        "bioproject",
         "sra"
       ]
     },
@@ -90709,6 +92061,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Bulk RNA-seq analysis of Wild type E18 and TIE2 null E20 porcine embryos",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1576270"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1576270"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1576270"
+        ]
+      },
+      "observation_ids": [
+        "obs-b46ff1bc2cecc45e115b"
+      ],
+      "record_id": "cbx-a3451214eaab40ee",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Omega-3 Supplementation with Lipid Biomarker Assessment in Youth with Migraine: A Quasi-Randomized Controlled Feasibility Trial",
       "evidence_state": "observed",
       "identifiers": {
@@ -91054,6 +92432,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Impact of HMS Plus Device on Postoperative Blood Loss During Cardiac Surgery",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT03885193"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT03885193"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT03885193"
+        ]
+      },
+      "observation_ids": [
+        "obs-1ff51a4f0de67896388b"
+      ],
+      "record_id": "cbx-a3f24ba78810daa7",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Real-World Outcomes in COPD Patients Starting Trixeo (Budesonide/Glycopyrronium/Formoterol) in Spain.",
       "evidence_state": "observed",
       "identifiers": {
@@ -91180,6 +92584,32 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Lessons learned from deploying imaging AI with the open PACS-AI platform",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1038/s41746-026-03577-3"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1038/s41746-026-03577-3"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7214405993"
+        ]
+      },
+      "observation_ids": [
+        "obs-2c261238207c97b7a3d5"
+      ],
+      "record_id": "cbx-a43dd014d3825714",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
@@ -93271,6 +94701,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Chrysophanol protects against myocardial infarction through PI3K-driven Nrf2 activation",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1568373"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1568373"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1568373"
+        ]
+      },
+      "observation_ids": [
+        "obs-71cebe06e114cf79bdbe"
+      ],
+      "record_id": "cbx-a760c6a4a67b25b4",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "From Data to Decision: Interpretable and Reliable Heart Disease Risk Prediction.",
       "evidence_state": "observed",
       "identifiers": {
@@ -94701,6 +96157,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Site-Scale Annual Extreme Climate Indices for Guangxi, China, Derived from QDM-Downscaled CMIP6 Projections under SSP2-4.5 (1981\u20132100)",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25231229"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25231229"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25231229"
+        ]
+      },
+      "observation_ids": [
+        "obs-967f7c538df923da80ab"
+      ],
+      "record_id": "cbx-aa121af92d663f30",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Continuous Chest Wall Vibration in COPD Rehabilitation",
       "evidence_state": "observed",
       "identifiers": {
@@ -95780,6 +97262,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Prognostic factors and prediction models to determine 30-day mortality in civilian trauma: a systematic review and meta-analysis of statistical and machine learning models",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1186/s41512-026-00249-4"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1186/s41512-026-00249-4"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7251885730"
+        ]
+      },
+      "observation_ids": [
+        "obs-335fd6e5020a2c8fe991"
+      ],
+      "record_id": "cbx-ac1c51f1af2aa186",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "An Observational Study Of Indian Breast Cancer Patients Receiving Adjuvant Therapy With Aromasin",
       "evidence_state": "observed",
       "identifiers": {
@@ -95934,6 +97442,32 @@
       "record_type": "publication",
       "sources": [
         "pubmed"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Computational identification and in vitro evaluation of astragaloside II as an inhibitor of dengue virus NS1-induced endothelial hyperpermeability",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.12.766166"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.12.766166"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.12.766166:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-b73c295b16df0920be40"
+      ],
+      "record_id": "cbx-ac752d46f4312bae",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
       ]
     },
     {
@@ -97226,6 +98760,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "FIGURE 2 in Morphological and molecular evidence for a new species of Saxifraga (Saxifragaceae) from southwestern China",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262772"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262772"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262772"
+        ]
+      },
+      "observation_ids": [
+        "obs-067b51643f1ee57aa8ef"
+      ],
+      "record_id": "cbx-af3f2370093adfcd",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Daten der Notaufnahmesurveillance",
       "evidence_state": "observed",
       "identifiers": {
@@ -97456,6 +99016,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Edge-Ready Explainable Deep Learning for Early Multi-Class Classification of Congenital Heart Disease from Pediatric Chest X-Rays",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.21203/rs.3.rs-11826621/v1"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.21203/rs.3.rs-11826621/v1"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7251693356"
+        ]
+      },
+      "observation_ids": [
+        "obs-d9deda4ed89cb3cf4433"
+      ],
+      "record_id": "cbx-af7ed0eb22c732bb",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
@@ -98666,6 +100252,32 @@
         "obs-7a9a8600a766331a2385"
       ],
       "record_id": "cbx-b24d1bfe37223b7f",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Ultralytics YOLO",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262773"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262773"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262773"
+        ]
+      },
+      "observation_ids": [
+        "obs-15a6552dfdb7a29ed315"
+      ],
+      "record_id": "cbx-b26812e1d0ea6cda",
       "record_type": "other",
       "sources": [
         "zenodo"
@@ -100368,6 +101980,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Data and verification code for \"Flux Variability Midpoints Do Not Form a Feasible Rate Set: A Practical Check for Coupling Metabolic Models to Bioprocess Simulations\"",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262702"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262702"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262702"
+        ]
+      },
+      "observation_ids": [
+        "obs-534020864dca905fa34f"
+      ],
+      "record_id": "cbx-b61b3e01fd44959a",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "\"5E\" TA'LIM MODELIDA BOSHLANG'ICH SINF O'QUVCHILARINING KREATIV FIKRLASHINI RIVOJLANTIRISH",
       "evidence_state": "observed",
       "identifiers": {
@@ -100650,6 +102288,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "ADAPTIV RAQAMLI TA'LIM MUHITIDA INGLIZ TILINI O'QITISHNING  INDIVIDUAL TA'LIM TRAYEKTORIYASINI LOYIHALASH",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262923"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262923"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262923"
+        ]
+      },
+      "observation_ids": [
+        "obs-cb2647f22602b4e1dea1"
+      ],
+      "record_id": "cbx-b71c53640fe7cc19",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -103564,6 +105228,32 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Wearable physiological and biochemical sensors with machine learning for sports performance and health",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1039/d6sd00200e"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1039/d6sd00200e"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7240050137"
+        ]
+      },
+      "observation_ids": [
+        "obs-40117208dafa931e0dd5"
+      ],
+      "record_id": "cbx-bcf7676903fc6da9",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
@@ -106630,6 +108320,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "An Exact Seven-Vertex Upper Bound Below 0.557305 for Tur\u00e1n's Tetrahedron Problem",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262954"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262954"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262954"
+        ]
+      },
+      "observation_ids": [
+        "obs-f3f0a6ba94a5b18d3aa0"
+      ],
+      "record_id": "cbx-c27125420a54ef90",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Prototype-based interpretable sleep staging with physiologically plausible sub-stage pattern discovery",
       "evidence_state": "observed",
       "identifiers": {
@@ -106681,7 +108397,9 @@
       ]
     },
     {
-      "aliases": [],
+      "aliases": [
+        "CTFR/Molecule A interaction regulates cardiomyocyte ferroptosis through glycolysis energy metabolism"
+      ],
       "canonical_name": "RNA-seq",
       "evidence_state": "observed",
       "identifiers": {
@@ -106693,17 +108411,20 @@
           "identifier_type": "bioproject",
           "identifier_value": "PRJNA1568573"
         },
-        "observation_count": 1,
+        "observation_count": 2,
         "source_record_ids": [
+          "bioproject:PRJNA1568573",
           "sra:SRA2600317"
         ]
       },
       "observation_ids": [
-        "obs-671354d3e8c81461e057"
+        "obs-671354d3e8c81461e057",
+        "obs-f6a31425ffe9980dc394"
       ],
       "record_id": "cbx-c2954311e67a9a77",
       "record_type": "dataset",
       "sources": [
+        "bioproject",
         "sra"
       ]
     },
@@ -106783,6 +108504,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Matrix stiffness controls endothelial inflammatory gene expression via GTF2I regulation of microRNAs",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1567973"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1567973"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1567973"
+        ]
+      },
+      "observation_ids": [
+        "obs-0471879e8aa510cbe0f6"
+      ],
+      "record_id": "cbx-c2c90a9c7e44f706",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
       ]
     },
     {
@@ -115103,6 +116850,58 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Partially shared representational space for vision and language across objects, scenes, and visual events",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.13.762800"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.13.762800"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.13.762800:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-0ec5e65d58d67e1c8801"
+      ],
+      "record_id": "cbx-d1dbae8cf621602a",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Time-Restricted Eating for Weight-Loss Maintenance",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT07163455"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT07163455"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT07163455"
+        ]
+      },
+      "observation_ids": [
+        "obs-085150cbdecfa772a17f"
+      ],
+      "record_id": "cbx-d1eb03024322956a",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "ASSESSING FOOD INDUSTRY DEVELOPMENT USING MACHINE LEARNING METHODS: THE CASE OF KASHKADARYA REGION",
       "evidence_state": "observed",
       "identifiers": {
@@ -115521,6 +117320,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Aging, Structural, and Neighborhood-Environmental Correlates of Cardiovascular-Kidney-Metabolic Risk Factor Burden Across U.S. Census Tracts",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.12.26367979"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.12.26367979"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.11.12.26367979:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-a6f055d6bf73c3c936b2"
+      ],
+      "record_id": "cbx-d2ad71432193b2d4",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "The Study for the Reliability and Validity of Incremental Shuttle Walking Test for COPD Patients in Korea",
       "evidence_state": "observed",
       "identifiers": {
@@ -115675,6 +117500,33 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Bulk RNA-seq analysis of Wild type E18 and TIE2 null E20 porcine embryos",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE359052",
+        "geo": "GSE359052"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE359052"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE359052"
+        ]
+      },
+      "observation_ids": [
+        "obs-3a5ea4876426998a2e0b"
+      ],
+      "record_id": "cbx-d327264d03662c37",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
       ]
     },
     {
@@ -119540,6 +121392,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Replication Package for \"Human-Inspired Learning Strategies for Improving Autonomous Driving Systems on Out-of-Distribution Inputs: An Empirical Study\"",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.24701047"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.24701047"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:24701047"
+        ]
+      },
+      "observation_ids": [
+        "obs-20c1109f206889b9940d"
+      ],
+      "record_id": "cbx-da8d1b0babe4f0d6",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Comparing Reversal With Neostigmine and Sugammadex in Paediatric",
       "evidence_state": "observed",
       "identifiers": {
@@ -119640,6 +121518,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Identification of Egfr as a Candidate Regulator of Cardiomyocyte Death After Myocardial Infarction Through Transcriptomic Screening",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1570089"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1570089"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1570089"
+        ]
+      },
+      "observation_ids": [
+        "obs-7b6edb2240201ce696ca"
+      ],
+      "record_id": "cbx-dabb9c1ae8950729",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
       ]
     },
     {
@@ -120659,6 +122563,32 @@
         "obs-98b7f66e1e514b1cdb0b"
       ],
       "record_id": "cbx-dce6be2545a622f1",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "English majors' satisfaction with the Coco English app: A study at Guangdong university of science and technology",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262520"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262520"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262520"
+        ]
+      },
+      "observation_ids": [
+        "obs-97d588cc19220f4652c6"
+      ],
+      "record_id": "cbx-dced8ee0a6df61da",
       "record_type": "other",
       "sources": [
         "zenodo"
@@ -122663,6 +124593,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "THE IMPACT OF PRE-LISTENING TASKS ON EFL LISTENING ACCURACY",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262331"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262331"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262331"
+        ]
+      },
+      "observation_ids": [
+        "obs-cc0bddcd1c156bf6e092"
+      ],
+      "record_id": "cbx-df572a5922e08930",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Ripening, fermentation and defences of honey: verified magnitudes of chapters 3 to 5 of Book 106",
       "evidence_state": "observed",
       "identifiers": {
@@ -124203,6 +126159,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "In vivo characterization of a humanized centenarian SIRT6 N308K/A313S mouse model reveals enhanced muscular endurance",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1574448"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1574448"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1574448"
+        ]
+      },
+      "observation_ids": [
+        "obs-d70e65449a828d449481"
+      ],
+      "record_id": "cbx-e1fb1780a5ffa0da",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
       ]
     },
     {
@@ -125950,6 +127932,32 @@
       ]
     },
     {
+      "aliases": [],
+      "canonical_name": "Lead exposure disrupts calcium dynamics in a chamber-specific manner in human-induced pluripotent stem cell-derived cardiomyocytes",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1574121"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1574121"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1574121"
+        ]
+      },
+      "observation_ids": [
+        "obs-5106be054545a79907be"
+      ],
+      "record_id": "cbx-e58627b80efd882f",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
+      ]
+    },
+    {
       "aliases": [
         "Gut microbiota profiling in a mouse model of isoproterenol-induced cardiac dysfunction and remodeling following Lingguizhugan Decoction treatment"
       ],
@@ -126291,6 +128299,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Transcriptome of leaves of Brassica nigra at the seedling stage",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1571187"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1571187"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1571187"
+        ]
+      },
+      "observation_ids": [
+        "obs-24e55d5621e0751bc7b5"
+      ],
+      "record_id": "cbx-e68a4cd655211456",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
       ]
     },
     {
@@ -127109,6 +129143,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "FUTBOL MUSOBAQASI E'LONLARI ORQALI INGLIZ TILIDA TINGLAB  TUSHUNISH VA ANIQ AXBOROTNI YETKAZISHNI O'RGATISH",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25263078"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25263078"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25263078"
+        ]
+      },
+      "observation_ids": [
+        "obs-e97e0d05618657fb6705"
+      ],
+      "record_id": "cbx-e80f95f5f2fc644a",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Chromosome-level genome assembly of the crab-eating frog (Fejervarya cancrivora) using PacBio HiFi and Hi-C sequencing",
       "evidence_state": "observed",
       "identifiers": {
@@ -127415,6 +129475,32 @@
         "obs-6f11e35c591f21a83e96"
       ],
       "record_id": "cbx-e8a5bdc86f7b274d",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Left Atrial Appendage (LAA) Clot With Severe Mitral Stenosis",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT05186649"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT05186649"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT05186649"
+        ]
+      },
+      "observation_ids": [
+        "obs-70a471e9acd268d2c61c"
+      ],
+      "record_id": "cbx-e8c70d8210a1e4ee",
       "record_type": "other",
       "sources": [
         "clinicaltrials"
@@ -128097,6 +130183,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Carvedilol and Alverine in Portal Hypertension",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT06696248"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT06696248"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT06696248"
+        ]
+      },
+      "observation_ids": [
+        "obs-7649ae666d405976c53b"
+      ],
+      "record_id": "cbx-ea2f1281be0b4a5a",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -129399,6 +131511,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "WJMSCs Anti-inflammatory Therapy in Acute Myocardial Infarction",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT04551443"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT04551443"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT04551443"
+        ]
+      },
+      "observation_ids": [
+        "obs-f280890f3aa1c8360e8d"
+      ],
+      "record_id": "cbx-ed5403d577954798",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -131516,6 +133654,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Mind-Body Interventions in Coronary Artery Disease",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT07633132"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT07633132"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT07633132"
+        ]
+      },
+      "observation_ids": [
+        "obs-e6bddffa25fca64df92a"
+      ],
+      "record_id": "cbx-f04c027aa557f4ba",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "A Unified Tokenization Framework for Pain Recognition using Heterogeneous 3D Modalities",
       "evidence_state": "observed",
       "identifiers": {
@@ -131587,6 +133751,32 @@
         "obs-5a320e8cc17414b2b9b8"
       ],
       "record_id": "cbx-f065458d293d04cf",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "vlfedenoise: deep-learning denoiser of shallow very low frequency earthquake signals in ocean-bottom seismograms",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25263176"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25263176"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25263176"
+        ]
+      },
+      "observation_ids": [
+        "obs-a322c2846accd43f7853"
+      ],
+      "record_id": "cbx-f078bd151399e43e",
       "record_type": "other",
       "sources": [
         "zenodo"
@@ -134246,6 +136436,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "FIGURE 1 in Adustochaete sinensis (Auriculariales, Basidiomycota): a new species from Yunnan, Southwest China, based on morphology and phylogeny",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25262968"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25262968"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25262968"
+        ]
+      },
+      "observation_ids": [
+        "obs-93685d1375ebbfe8ef3a"
+      ],
+      "record_id": "cbx-f5228e4f038763fa",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Comparing Effects of Liraglutide and Bariatric Surgery on Weight Loss, Liver Function, Body Composition, Insulin Resistance, Endothelial Function and Biomarkers of Non-alcoholic Steatohepatitis (NASH) in Obese Asian Adults",
       "evidence_state": "observed",
       "identifiers": {
@@ -134294,6 +136510,32 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "NeuroAlign-EEG: Sensor-Aware Neuro-Token Learning and Clinical Report Alignment for EEG Foundation Modeling",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1177/15500594261514806"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1177/15500594261514806"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7252087182"
+        ]
+      },
+      "observation_ids": [
+        "obs-bf21c7b328d30f7d2b3d"
+      ],
+      "record_id": "cbx-f538b1387d8ec3bd",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
@@ -134424,6 +136666,32 @@
       "record_type": "publication",
       "sources": [
         "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Renal Artery Denervation In Addition to Catheter Ablation To Eliminate Atrial Fibrillation",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT01873352"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT01873352"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT01873352"
+        ]
+      },
+      "observation_ids": [
+        "obs-71e7de97de00429a13da"
+      ],
+      "record_id": "cbx-f5e8e76df5195651",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
       ]
     },
     {
@@ -137230,7 +139498,9 @@
       ]
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Bisphenol A provoked osteogenic calcification in mesenchymal stem cells of heart valve mitigated by quercetin"
+      ],
       "canonical_name": "control",
       "evidence_state": "observed",
       "identifiers": {
@@ -137242,17 +139512,20 @@
           "identifier_type": "bioproject",
           "identifier_value": "PRJNA1575171"
         },
-        "observation_count": 1,
+        "observation_count": 2,
         "source_record_ids": [
+          "bioproject:PRJNA1575171",
           "sra:SRA2615058"
         ]
       },
       "observation_ids": [
+        "obs-bbb6c53732d4acd0f62e",
         "obs-dc98ae7a80b2e1b6ad82"
       ],
       "record_id": "cbx-faf15d2e361f80d9",
       "record_type": "dataset",
       "sources": [
+        "bioproject",
         "sra"
       ]
     },
@@ -137306,6 +139579,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Integrated Metabolomic and Transcriptomic Profiling of Endothelial Cells Exposed to Atheroprone vs. Atheroprotective Flow",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1575819"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1575819"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1575819"
+        ]
+      },
+      "observation_ids": [
+        "obs-cd604f2ec7f9dffa0d76"
+      ],
+      "record_id": "cbx-fb0502f2206dd963",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
       ]
     },
     {
@@ -138410,6 +140709,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "A reduced TBX5-dependent gene regulatory network links atrial fibrillation and heart failure [snRNA-seq]",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1570951"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1570951"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "bioproject:PRJNA1570951"
+        ]
+      },
+      "observation_ids": [
+        "obs-bcaed77d874619dd6786"
+      ],
+      "record_id": "cbx-fd217f83128c246e",
+      "record_type": "dataset",
+      "sources": [
+        "bioproject"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Source data for the article \"Coherent control of exchange-coupled end spins in topological graphene nanoribbons\"",
       "evidence_state": "observed",
       "identifiers": {
@@ -138481,6 +140806,32 @@
         "obs-20a38d0996ddef024371"
       ],
       "record_id": "cbx-fd34245652c72517",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Single-Ascending Dose Study of JK07 in Subjects With HFpEF",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT05322616"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT05322616"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT05322616"
+        ]
+      },
+      "observation_ids": [
+        "obs-666642dece3c2fc1eee3"
+      ],
+      "record_id": "cbx-fd3f900d6d09c99f",
       "record_type": "other",
       "sources": [
         "clinicaltrials"
@@ -139767,6 +142118,32 @@
         "obs-6204a2641cefba489807"
       ],
       "record_id": "cbx-ff7bbda243179e56",
+      "record_type": "other",
+      "sources": [
+        "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "A Study to Learn How Different Levels of Decreased Liver Function Influence Blood Levels of Elinzanetant Compared to Normal Liver Function in Male and Female Participants",
+      "evidence_state": "observed",
+      "identifiers": {
+        "nct": "NCT04903821"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "nct",
+          "identifier_value": "NCT04903821"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "clinicaltrials:NCT04903821"
+        ]
+      },
+      "observation_ids": [
+        "obs-09a37179900f440e3205"
+      ],
+      "record_id": "cbx-ff95b0593340a613",
       "record_type": "other",
       "sources": [
         "clinicaltrials"
