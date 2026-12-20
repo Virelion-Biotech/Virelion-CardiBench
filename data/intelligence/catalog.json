@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:51:38.391967+00:00",
+  "generated_at": "2026-12-20T10:55:13.191193+00:00",
   "links": [],
   "records": [
     {
@@ -371,6 +371,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Network pharmacology and molecular docking-based prediction of molecular target and signaling pathways of piperine in the treatment of Parkinson disease",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.4103/ijp.ijp_832_25"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.4103/ijp.ijp_832_25"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W4410159873"
+        ]
+      },
+      "observation_ids": [
+        "obs-1f74f8ae7462a5b8d57c"
+      ],
+      "record_id": "cbx-00aac23c6cb0d25d",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "A Study of the Long-term Safety and Efficacy of Danicamtiv in Adults With Symptomatic Genetic and Familial Dilated Cardiomyopathy",
       "evidence_state": "observed",
       "identifiers": {
@@ -495,6 +521,32 @@
       ],
       "record_id": "cbx-00dc7a22e9e61a0a",
       "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Elsie Welter Natural History Museum of Concordia College.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448225"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448225"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448225"
+        ]
+      },
+      "observation_ids": [
+        "obs-50c4e67cf16b58d03ac4"
+      ],
+      "record_id": "cbx-00defc0b6818ccf0",
+      "record_type": "dataset",
       "sources": [
         "zenodo"
       ]
@@ -2261,6 +2313,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Monaco under pressure: a postdoctoral study of gendered labor divisions",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.83842/dr3kdd03"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.83842/dr3kdd03"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448299"
+        ]
+      },
+      "observation_ids": [
+        "obs-3742f2b63ae4390b764b"
+      ],
+      "record_id": "cbx-03fb4e83347b47ef",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "NSEC v3 dataset: simulated battery thermal-runaway campaign and verification results for a neuro-symbolic edge cluster",
       "evidence_state": "observed",
       "identifiers": {
@@ -2808,6 +2886,32 @@
       "record_type": "publication",
       "sources": [
         "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Collezione di Mastigophora dell'Erbario generale del Museo di Storia naturale di Firenze | Mastigophora collection of the General Herbarium of the Natural History Museum of Florence.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448259"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448259"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448259"
+        ]
+      },
+      "observation_ids": [
+        "obs-8e2078fe376a234a6403"
+      ],
+      "record_id": "cbx-04a61cb6d577534d",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -3843,6 +3947,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: From just a few to the most type-rich herbarium for Veronica L. (Plantaginaceae) - The effect of digitization of the Mus\u00e9um national d'Histoire naturelle herbarium in Paris.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448221"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448221"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448221"
+        ]
+      },
+      "observation_ids": [
+        "obs-d24af29edea21b13a8fd"
+      ],
+      "record_id": "cbx-06820ee656b5c203",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Wearable sensing technologies and machine learning for fatigue assessment in sport horses",
       "evidence_state": "observed",
       "identifiers": {
@@ -4596,6 +4726,34 @@
       "record_type": "publication",
       "sources": [
         "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "DynaST-seq enables transcriptome-wide profiling of spatiotemporal dynamics of gene expression in tissues.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1126/sciadv.aek0631",
+        "pmcid": "PMC13885339",
+        "pmid": "43210862"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1126/sciadv.aek0631"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "europepmc:43210862"
+        ]
+      },
+      "observation_ids": [
+        "obs-8b1f6900c4754c827943"
+      ],
+      "record_id": "cbx-0823e5bc689b1039",
+      "record_type": "publication",
+      "sources": [
+        "europepmc"
       ]
     },
     {
@@ -10958,6 +11116,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Phasmidos de la Colecci\u00f3n Entomol\u00f3gica \"Dra. Lilia Estela Neder\"- INBIAL, UNJu.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448194"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448194"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448194"
+        ]
+      },
+      "observation_ids": [
+        "obs-07714d755f1e8b5e802c"
+      ],
+      "record_id": "cbx-126ed50e6ba0f57f",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "BRS and collocated seismometer data from LIGO at Hanford and Livingston.",
       "evidence_state": "observed",
       "identifiers": {
@@ -16150,6 +16334,32 @@
       "record_type": "publication",
       "sources": [
         "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: A taxonomic revision of Habralictus Moure, 1941 from Brazil, with description of four new species (Hymenoptera: Apidae).",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448255"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448255"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448255"
+        ]
+      },
+      "observation_ids": [
+        "obs-a971cc8843ae5f93c6d1"
+      ],
+      "record_id": "cbx-1b4301a5fdefecaa",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -22032,6 +22242,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Improving Target-Adverse Event Association Prediction via Inverse Node Frequency Transformation to Mitigate Knowledge Graph Topological Bias",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.19.767791"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.19.767791"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.19.767791:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-fe79c64379f98f0ba647"
+      ],
+      "record_id": "cbx-260dbdcbcb1983cd",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Serum Raman spectroscopy as a blood-based triage test for bladder cancer: a retrospective proof-of-concept study",
       "evidence_state": "observed",
       "identifiers": {
@@ -24741,6 +24977,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Trajectory fit alone does not identify causal edges: a white-box masked ODE benchmark for trans-omics digital twins of drug action mechanisms",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.09.22.753490"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.09.22.753490"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.09.22.753490:2"
+        ]
+      },
+      "observation_ids": [
+        "obs-ea62a89df0a8cb6851e3"
+      ],
+      "record_id": "cbx-2ad8dbc546f4414a",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "WAMIF : Young Women Presenting Acute Myocardial Infarction in France",
       "evidence_state": "observed",
       "identifiers": {
@@ -26307,6 +26569,33 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Demographic-aware self-supervised anomaly detection pretraining for equitable rare cardiac diagnosis.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1016/j.artmed.2026.103570",
+        "pmid": "43165999"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1016/j.artmed.2026.103570"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "pubmed:43165999"
+        ]
+      },
+      "observation_ids": [
+        "obs-aa4a9811d758b0deb898"
+      ],
+      "record_id": "cbx-2da143c4eb73b10c",
+      "record_type": "publication",
+      "sources": [
+        "pubmed"
       ]
     },
     {
@@ -34008,6 +34297,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "NeuroSim: a clinically informed multi-disorder EEG simulator with personalized pattern injection and AI-driven neurological modeling",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.19.767788"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.19.767788"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.19.767788:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-8df033fffeacc94cae5d"
+      ],
+      "record_id": "cbx-3a10fd34334e5975",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Amharic Idiomatic and Literal Phrase Dataset for Transformer-Based Idiom Identification",
       "evidence_state": "observed",
       "identifiers": {
@@ -34082,6 +34397,32 @@
       "record_type": "publication",
       "sources": [
         "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: A new start? Revision of the genera Anauchen, Bensonella, Gyliotrachela and Hypselostoma (Gastropoda, Eupulmonata, Hypselostomatidae) of Southeast Asia with description of 46 new species.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448226"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448226"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448226"
+        ]
+      },
+      "observation_ids": [
+        "obs-58688be5321452ad2667"
+      ],
+      "record_id": "cbx-3a4db443b1606a20",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -36609,6 +36950,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "SUN'IY INTELLEKT ASOSIDA ISHLAB \u00c7IQILGAN METODIK YONDASHUVLAR TIZIMI",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448149"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448149"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448149"
+        ]
+      },
+      "observation_ids": [
+        "obs-8cd169653453ceabe7d2"
+      ],
+      "record_id": "cbx-3e19cee511eb8184",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Defensive medicine and advanced imaging overuse in emergency departments: A focused review of imaging stewardship and overcrowding",
       "evidence_state": "observed",
       "identifiers": {
@@ -37230,6 +37597,32 @@
       "record_type": "publication",
       "sources": [
         "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Early Heart Disease Prediction Using Machine Learning",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.47392/irjaeh.2026.0808"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.47392/irjaeh.2026.0808"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7253020757"
+        ]
+      },
+      "observation_ids": [
+        "obs-bfc2d8fea16b81f59b97"
+      ],
+      "record_id": "cbx-3f40511047eb613c",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
@@ -38199,6 +38592,34 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Color-Encoded Electrocardiography for Deep Learning: Clinical-Variable Encoding, Multimodal Comparators, and\u00a0Atrial Fibrillation Evidence.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1002/kjm2.70335",
+        "pmcid": "PMC13885746",
+        "pmid": "43210995"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1002/kjm2.70335"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "europepmc:43210995"
+        ]
+      },
+      "observation_ids": [
+        "obs-551392ebfa14ec25a13e"
+      ],
+      "record_id": "cbx-41173ac84e7e2053",
+      "record_type": "publication",
+      "sources": [
+        "europepmc"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Gait Analysis Parameter and Upper Limb Evaluation in Adult Patients With Neurological or Metabolic Pathology",
       "evidence_state": "observed",
       "identifiers": {
@@ -38221,6 +38642,33 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "TotalRNAseq_mouse_heart_M1",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1140118",
+        "sra": "SRA2625580"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1140118"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "sra:SRA2625580"
+        ]
+      },
+      "observation_ids": [
+        "obs-d39851de9368353f134b"
+      ],
+      "record_id": "cbx-413be1a88fb83596",
+      "record_type": "dataset",
+      "sources": [
+        "sra"
       ]
     },
     {
@@ -42633,6 +43081,33 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Dynamic Curling Index: a machine learning-based approach for the echocardiographic diagnosis of posterior systolic curling.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1016/j.cmpb.2026.109757",
+        "pmid": "43181171"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1016/j.cmpb.2026.109757"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "pubmed:43181171"
+        ]
+      },
+      "observation_ids": [
+        "obs-2db5ca2848dfd7290199"
+      ],
+      "record_id": "cbx-4860314738cee8f1",
+      "record_type": "publication",
+      "sources": [
+        "pubmed"
       ]
     },
     {
@@ -48602,9 +49077,9 @@
     },
     {
       "aliases": [
-        "CFIAFB20250262_S.enterica"
+        "CFIAFB20250129_S.enterica"
       ],
-      "canonical_name": "CFIAFB20250129_S.enterica",
+      "canonical_name": "CFIAFB20250116_S.enterica",
       "evidence_state": "observed",
       "identifiers": {
         "bioproject": "PRJNA417863"
@@ -56358,6 +56833,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Orthoptera And Related Orders Orthoptera And Related Orders Of Guam.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448262"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448262"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448262"
+        ]
+      },
+      "observation_ids": [
+        "obs-3f2f8fefeb8ba07e9fc8"
+      ],
+      "record_id": "cbx-6057fe2e05545401",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Diet, Genetics, and CVD Risk Factor Response in Blacks",
       "evidence_state": "observed",
       "identifiers": {
@@ -58142,6 +58643,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Multimodal modelling of the brain age gap reveals geographical disparities in healthy aging and cognitive decline",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1038/s41467-026-81131-1"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1038/s41467-026-81131-1"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7252950682"
+        ]
+      },
+      "observation_ids": [
+        "obs-fcf827f10042f43c4ced"
+      ],
+      "record_id": "cbx-63072a6a04f1c182",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Beyond ICD Codes: Fine-Tuning LLMs for In-Hospital Cardiac Arrest Identification from EHR Notes",
       "evidence_state": "observed",
       "identifiers": {
@@ -58815,6 +59342,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Designing infection prevalence and seroprevalence surveys for learning infection dynamics",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.07.01.26356511"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.07.01.26356511"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.07.01.26356511:2"
+        ]
+      },
+      "observation_ids": [
+        "obs-b0828dfca5c8dc47759e"
+      ],
+      "record_id": "cbx-6415d8040b0ebca6",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
       ]
     },
     {
@@ -68287,6 +68840,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Learning RNA secondary structure from chemical probing with MXfold2",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.18.767577"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.18.767577"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.18.767577:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-0590108034b92b04df83"
+      ],
+      "record_id": "cbx-74b44e50996c4f75",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "microsoft/Qcodes: QCoDeS 0.61.0",
       "evidence_state": "observed",
       "identifiers": {
@@ -70108,6 +70687,34 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Position Statement on the Use of Multiparametric Mapping for Advanced Tissue Characterization by Cardiovascular Magnetic Resonance - 2026.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.36660/abc.20260859",
+        "pmcid": "PMC13885310",
+        "pmid": "43203049"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.36660/abc.20260859"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "europepmc:43203049"
+        ]
+      },
+      "observation_ids": [
+        "obs-ad2ec4e035fa6185dbc2"
+      ],
+      "record_id": "cbx-7866a23e1723b330",
+      "record_type": "publication",
+      "sources": [
+        "europepmc"
       ]
     },
     {
@@ -74206,6 +74813,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "An ICD-10-based algorithm for identifying the cause of acute respiratory failure in mechanically ventilated patients",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.18.26368330"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.18.26368330"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.11.18.26368330:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-b2a878aa69020d91c7c7"
+      ],
+      "record_id": "cbx-7f4372cfb9f40535",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "HQML-ICU: hybrid quantum-classical machine learning for ICU mortality prediction using MIMIC-IV electronic health records",
       "evidence_state": "observed",
       "identifiers": {
@@ -74333,6 +74966,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Analysing Spatial and Temporal Concept Drift in Forecasting Malnutrition Admissions in Kenya",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.18.26367901"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.18.26367901"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.11.18.26367901:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-9cfa2e61119f5537d8b4"
+      ],
+      "record_id": "cbx-7f6fc3cea81808c4",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
       ]
     },
     {
@@ -74936,6 +75595,33 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "RNA seq of Dichotomyctere fluviatilis heart tissue",
+      "evidence_state": "observed",
+      "identifiers": {
+        "bioproject": "PRJNA1581670",
+        "sra": "SRA2625718"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "bioproject",
+          "identifier_value": "PRJNA1581670"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "sra:SRA2625718"
+        ]
+      },
+      "observation_ids": [
+        "obs-de597ac737b629de3f9b"
+      ],
+      "record_id": "cbx-804a7c708dc04f63",
+      "record_type": "dataset",
+      "sources": [
+        "sra"
       ]
     },
     {
@@ -76250,6 +76936,32 @@
       ],
       "record_id": "cbx-82492ff57bfc9eb4",
       "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Ant type specimens (Hymenoptera, Formicidae) in the collection of Volodymyr Opanasovych Karawajew. Communication 3. Formicinae.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448239"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448239"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448239"
+        ]
+      },
+      "observation_ids": [
+        "obs-d518683d5ca4c4e745f1"
+      ],
+      "record_id": "cbx-8249c0473ac9ed5c",
+      "record_type": "dataset",
       "sources": [
         "zenodo"
       ]
@@ -78862,6 +79574,32 @@
       ],
       "record_id": "cbx-866f5d3732799891",
       "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Two new genera and six new species of flat mites (Prostigmata: Tenuipalpidae) from Goodeniaceae (Asterales) in Australia.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448274"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448274"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448274"
+        ]
+      },
+      "observation_ids": [
+        "obs-84295df8e565bf6120ab"
+      ],
+      "record_id": "cbx-8670fc7b2e37d518",
+      "record_type": "dataset",
       "sources": [
         "zenodo"
       ]
@@ -87187,6 +87925,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Herbarium Lagger (MHNF-HLAGGER) of Mus\u00e9e d'histoire naturelle Fribourg.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448230"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448230"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448230"
+        ]
+      },
+      "observation_ids": [
+        "obs-924e97fc1550aaca00fd"
+      ],
+      "record_id": "cbx-9438aa8225e81517",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Cardiometabolic Effects of Dapagliflozin in Heart Failure With Reduced or Mildly Reduced Ejection Fraction",
       "evidence_state": "observed",
       "identifiers": {
@@ -92003,6 +92767,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Availability of Discovery and Containment Time Data in the VERIS Community Database (VCDB)",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448021"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448021"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448021"
+        ]
+      },
+      "observation_ids": [
+        "obs-4d2acc33a0286a64e12b"
+      ],
+      "record_id": "cbx-9b75c920b6cac4ed",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Verdicts and schema.org annotations of a JSON Schema compatibility study",
       "evidence_state": "observed",
       "identifiers": {
@@ -94496,6 +95286,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Sixteen in One: White-Belted Megaselia Rondani (Diptera: Phoridae) From the New World Challenge Species Concepts.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448191"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448191"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448191"
+        ]
+      },
+      "observation_ids": [
+        "obs-08be3da165dc7e58b250"
+      ],
+      "record_id": "cbx-a0249c5c0a1a7e27",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "GateStagger: base implementation and confirmation-budget experiments for construction submittal resource levelling",
       "evidence_state": "observed",
       "identifiers": {
@@ -95075,6 +95891,32 @@
       "sources": [
         "bioproject",
         "sra"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Caesarean delivery patterns and selected maternal-neonatal outcomes in an urban Tanzanian referral hospital: a retrospective record review.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.16.26368240"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.16.26368240"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.11.16.26368240:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-faf1c8018f82d0a37007"
+      ],
+      "record_id": "cbx-a107deb4fe6bad92",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
       ]
     },
     {
@@ -98756,6 +99598,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Assessment of species diversity of the Lathrotelinae (Lepidoptera: Crambidae) from the Philippines using morphology and DNA barcoding reveals eight new species.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448273"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448273"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448273"
+        ]
+      },
+      "observation_ids": [
+        "obs-62d58f79c4764bf23730"
+      ],
+      "record_id": "cbx-a651ab02f5a83e8a",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Wearable Technology and Artificial Intelligence in Sports Performance Analytics: A Data-Driven Framework for Athlete Development and Injury Prevention with Special Reference to Indian Sports",
       "evidence_state": "observed",
       "identifiers": {
@@ -101670,6 +102538,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: A revision of the genus Poloma Walker, 1855 (Lepidoptera, Eupterotidae) with the description of a new genus.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448208"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448208"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448208"
+        ]
+      },
+      "observation_ids": [
+        "obs-b48f733c562819cc4c01"
+      ],
+      "record_id": "cbx-ab64c499d09e3d03",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "The AVERT Sepsis Investigation",
       "evidence_state": "observed",
       "identifiers": {
@@ -103769,6 +104663,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Taxonomic revision of the Perilampus carolinensis species complex (Hymenoptera: Chalcidoidea: Perilampidae), and the description of five new species.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448188"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448188"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448188"
+        ]
+      },
+      "observation_ids": [
+        "obs-b8839b8c709fe9e87186"
+      ],
+      "record_id": "cbx-afa1c2187eac2393",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -107534,6 +108454,32 @@
       ],
       "record_id": "cbx-b762d9555039fe94",
       "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: One Hundred Years of Tyrannosaurus rex: The Skeletons.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448212"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448212"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448212"
+        ]
+      },
+      "observation_ids": [
+        "obs-bc90d11c9d867126af67"
+      ],
+      "record_id": "cbx-b766639443aff591",
+      "record_type": "dataset",
       "sources": [
         "zenodo"
       ]
@@ -113149,6 +114095,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "LCatlas: A Point-Of-Care Tool for Predicting Immunotherapy Outcomes in Non-Small Cell Lung Cancer",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.18.26368446"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.18.26368446"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.11.18.26368446:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-e51d50b6e37a44133bcd"
+      ],
+      "record_id": "cbx-c1f0dd9842d7663f",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Unlocking Sensitive Data with SPHERE in the Age of AI",
       "evidence_state": "observed",
       "identifiers": {
@@ -114701,6 +115673,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: First description of a male Melaphe apamea Hoffman & Lohmander, 1968 from Turkey (Diplopoda, Polydesmida, Xystodesmidae).",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448254"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448254"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448254"
+        ]
+      },
+      "observation_ids": [
+        "obs-6e1c7309be0b6aeb71de"
+      ],
+      "record_id": "cbx-c4532477d7ee4581",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "2004 BP velocity estimation benchmark model: exact velocity (vel_z6.25m_x12.5m_exact.segy.gz) with its documentation",
       "evidence_state": "observed",
       "identifiers": {
@@ -115663,6 +116661,32 @@
       ],
       "record_id": "cbx-c5967889e23ddfde",
       "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Further discussion of relationships within Australasian Neopilionidae (Opiliones: Phalangioidea), with description of two new species and eight new genera.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448197"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448197"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448197"
+        ]
+      },
+      "observation_ids": [
+        "obs-b19ce2e1eef6f73bcd69"
+      ],
+      "record_id": "cbx-c5970b945b09852e",
+      "record_type": "dataset",
       "sources": [
         "zenodo"
       ]
@@ -122302,6 +123326,33 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Single-cell analysis links GnRHa therapy to systemic inflammatory signatures of potential relevance to cardiovascular risk in prostate cancer",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE339313",
+        "geo": "GSE339313"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE339313"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE339313"
+        ]
+      },
+      "observation_ids": [
+        "obs-2f26db1e24c7e403ed7a"
+      ],
+      "record_id": "cbx-d0f7bdb8ba3bee10",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Trigonometric cyber-biomedical phase embedding for IoMT attack detection.",
       "evidence_state": "observed",
       "identifiers": {
@@ -124108,6 +125159,32 @@
       ],
       "record_id": "cbx-d5242e86b4fc4eea",
       "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Taxonomic review of the Aulacidae of Taiwan (Hymenoptera: Evanioidea) with description of a new species.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448238"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448238"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448238"
+        ]
+      },
+      "observation_ids": [
+        "obs-3e3a36b87684c8a73697"
+      ],
+      "record_id": "cbx-d5257067ed0d035d",
+      "record_type": "dataset",
       "sources": [
         "zenodo"
       ]
@@ -133996,6 +135073,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Daily-Academic: A Semantic Literature Discovery and Journal Tracking Platform for Biomedical Research",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.19.767813"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.19.767813"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.19.767813:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-7c9351b2c28cd30e6b2e"
+      ],
+      "record_id": "cbx-e5622a8c5bc01b4f",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Modified Ketogenic Diet in Patients With McArdle Disease Part B",
       "evidence_state": "observed",
       "identifiers": {
@@ -135467,6 +136570,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Diffusion-based vertex-wise connectomics encodes individual differences in cognition, affect and pathology",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.18.26368444"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.18.26368444"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.11.18.26368444:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-4dcaa3d41f75696f00df"
+      ],
+      "record_id": "cbx-e845caad04615b79",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Impact of New Anthropometric Indices on Outcomes After Cardiac Surgery",
       "evidence_state": "observed",
       "identifiers": {
@@ -136328,6 +137457,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Washington State University Collection.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448213"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448213"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448213"
+        ]
+      },
+      "observation_ids": [
+        "obs-10251c993e1156e79358"
+      ],
+      "record_id": "cbx-e9c93313a1badbc3",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Preregistration for Qualitative Studies",
       "evidence_state": "observed",
       "identifiers": {
@@ -136665,6 +137820,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: A needle in a haystack: Rediscovery and revised description of Ichnotropis microlepidota Marx, 1956, from the central highlands of Angola.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448216"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448216"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448216"
+        ]
+      },
+      "observation_ids": [
+        "obs-2a274bffbdef2d394386"
+      ],
+      "record_id": "cbx-ea8123354845a4ec",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -140665,6 +141846,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Linked collectors and determiners for: Validation of Sharifiella Santos Dias, 1958 (Acari: Ixodidae) as a genus of hard ticks containing S. theilerae (Hoogstraal, 1953), a parasite of tail-less tenrec, Tenrec ecaudatus (Schreber) (Afrosoricida: Tenrecidae) on Madagascar.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25448207"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25448207"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448207"
+        ]
+      },
+      "observation_ids": [
+        "obs-2fb4d31629487806ba30"
+      ],
+      "record_id": "cbx-f108c7538f2f4079",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Adaptive Fourier Memory Gated Learning for Patient-Level Myocardial Infarction Classification from Electrocardiogram Signals with Counterfactual Explanations",
       "evidence_state": "observed",
       "identifiers": {
@@ -141208,6 +142415,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "CELL-X: A Single-Cell Transcriptomics Framework for Cell-Type and Disease-State Prioritization of Type 2 Diabetes Risk Genes",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.18.767745"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.18.767745"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.18.767745:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-81f32de3272f9273a8c4"
+      ],
+      "record_id": "cbx-f1a85172d8cdd73b",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "SiGn: An Open-Source Signal-Generating fMRI Phantom for Dynamic Quality Assurance",
       "evidence_state": "observed",
       "identifiers": {
@@ -141548,6 +142781,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "China under pressure: a postdoctoral study of semiconductor defect states",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.83842/1afarn45"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.83842/1afarn45"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25448298"
+        ]
+      },
+      "observation_ids": [
+        "obs-82a8e730675ae8274ab3"
+      ],
+      "record_id": "cbx-f1fe472bf1d559d0",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -142068,6 +143327,32 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "SNP2Cluster-Py: A pathogen-agnostic, context-aware framework for Core SNP and transmission-cluster analysis",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.19.767809"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.19.767809"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.19.767809:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-14f87d4d70e7847500e3"
+      ],
+      "record_id": "cbx-f32f3f79d04b9457",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
       ]
     },
     {
@@ -147866,6 +149151,32 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "SFG-Net: a spatial-frequency guided network for skin lesion segmentation",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1038/s41598-026-83990-6"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1038/s41598-026-83990-6"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7252994037"
+        ]
+      },
+      "observation_ids": [
+        "obs-200affeaca249cdd7ae2"
+      ],
+      "record_id": "cbx-fd8be6c544dac42f",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
