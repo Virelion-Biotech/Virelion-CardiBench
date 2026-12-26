@@ -1,43 +1,43 @@
 {
   "catalog_file": "catalog.json",
-  "catalog_generated_at": "2026-12-25T12:21:27.388867+00:00",
-  "catalog_sha256": "b22b419d618237756bae5a9a4c5c929549f3cddb5e71422a99b0d0ec4154651c",
-  "release_id": "cardibench-intelligence-8bbb8b35fb1a9995dd1a",
+  "catalog_generated_at": "2026-12-26T11:46:14.301721+00:00",
+  "catalog_sha256": "469fa025dcf0f9a61d5fc3849ad35e996d6b42def8bb2018cd6a20a602879019",
+  "release_id": "cardibench-intelligence-fdc5228cd7a4f974459e",
   "results_file": "results.json",
   "results_sha256": "45ee331622d074d492a5b67388cae4b05ed3fe9e71110ace66e220b28e5523ea",
   "schema_version": "1.0",
   "summary": {
     "catalog": {
       "by_evidence_state": {
-        "observed": 5965
+        "observed": 6009
       },
       "by_source": {
-        "bioproject": 141,
-        "biorxiv": 361,
+        "bioproject": 142,
+        "biorxiv": 367,
         "clinicaltrials": 1336,
         "crossref": 34,
         "europepmc": 231,
         "geo": 254,
         "github": 1,
-        "medrxiv": 374,
-        "openalex": 823,
-        "pubmed": 119,
-        "sra": 123,
-        "zenodo": 2238
+        "medrxiv": 381,
+        "openalex": 826,
+        "pubmed": 120,
+        "sra": 124,
+        "zenodo": 2263
       },
       "by_type": {
-        "dataset": 1572,
-        "other": 2489,
-        "publication": 1903,
+        "dataset": 1587,
+        "other": 2501,
+        "publication": 1920,
         "repository": 1
       },
       "links": 0,
-      "records": 5965,
+      "records": 6009,
       "records_with_cross_artifact_links": 0,
-      "records_with_strong_identifier": 5961,
+      "records_with_strong_identifier": 6005,
       "records_without_strong_identifier": 4
     },
-    "catalog_generated_at": "2026-12-25T12:21:27.388867+00:00",
+    "catalog_generated_at": "2026-12-26T11:46:14.301721+00:00",
     "results": {
       "benchmarks": 1,
       "comparability_groups": 1,
