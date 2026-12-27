@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:46:14.301721+00:00",
+  "generated_at": "2026-12-27T11:53:17.024438+00:00",
   "links": [],
   "records": [
     {
@@ -3844,6 +3844,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "An updated open-source, large dataset of T1-weighted stroke brain MRIs and lesion segmentation masks",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.25.26369004"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.25.26369004"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.11.25.26369004:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-13d3ae0fbfc3c784c0ff"
+      ],
+      "record_id": "cbx-0646de7e93971042",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Optimal Frequency of High-Intensity Interval Training for Centrally Obese Adults",
       "evidence_state": "observed",
       "identifiers": {
@@ -4805,6 +4831,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Genome-wide Cell-free DNA Fragmentation Profiling at Transcription Start Sites Detects Cancer Without Cancer-Type-Specific Region Selection",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.06.22.733692"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.06.22.733692"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.06.22.733692:2"
+        ]
+      },
+      "observation_ids": [
+        "obs-50256c104dfe7bc0d1e2"
+      ],
+      "record_id": "cbx-079a63b83a6ac4fc",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
       ]
     },
     {
@@ -5930,6 +5982,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Replication data and code for: AI readiness and green bond markets: Marker or driver?",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25685573"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25685573"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685573"
+        ]
+      },
+      "observation_ids": [
+        "obs-c1d79f1833b17ecd788d"
+      ],
+      "record_id": "cbx-09d43d154c70e22c",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -18677,6 +18755,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Technical-vocational training outcomes through local courts in Honduras: Challenges and Opportunities",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.83842/trpygq74"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.83842/trpygq74"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685202"
+        ]
+      },
+      "observation_ids": [
+        "obs-8770d02c6ee314a01353"
+      ],
+      "record_id": "cbx-1d6a95f71e039303",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "AMP: An Automated Marker Based Motion Capture Processing Pipeline for Kinematic Trajectory Label Scrubbing and Gaps Filling",
       "evidence_state": "observed",
       "identifiers": {
@@ -27129,6 +27233,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Slope stability monitoring in district hospitals under Malta Conditions",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.83842/pm0ywq13"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.83842/pm0ywq13"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685278"
+        ]
+      },
+      "observation_ids": [
+        "obs-2ab3a20e408797e5786d"
+      ],
+      "record_id": "cbx-2baf2035a968f572",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Advancing Early Disease Prediction: Explainable Deep Learning for Symptom-based Large-Scale Multi-Class Diagnosis and Clinical Decision Support",
       "evidence_state": "observed",
       "identifiers": {
@@ -29036,6 +29166,32 @@
       ],
       "record_id": "cbx-2f0652c26e8b24d2",
       "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Chronic kidney disease monitoring in mining communities in Estonia",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.83842/8d6a0x81"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.83842/8d6a0x81"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685338"
+        ]
+      },
+      "observation_ids": [
+        "obs-4cef5142d4c2ba0ccd22"
+      ],
+      "record_id": "cbx-2f1068c169e762ba",
+      "record_type": "other",
       "sources": [
         "zenodo"
       ]
@@ -31185,6 +31341,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Illustrative MATLAB/MATPOWER scripts for Figures 3, 4, 5, and 8 \u2014 \"Optimal Power Flow in Multi-Energy Systems: Hydrogen, FACTS, and Hybrid Metaheuristic-Reinforcement Learning \u2014 A Critical Review\"",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25685077"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25685077"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685077"
+        ]
+      },
+      "observation_ids": [
+        "obs-469a09ef139867fb430a"
+      ],
+      "record_id": "cbx-32152885a3082628",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -34187,6 +34369,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Analysis code for \"DUSA-like bacteria across Argiope? Historical detections and contrasting Mesoplasma profiles in A. bruennichi\"",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25684569"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25684569"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25684569"
+        ]
+      },
+      "observation_ids": [
+        "obs-1f521703edbca922672d"
+      ],
+      "record_id": "cbx-36cfee9be65a2f0a",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "MedTRACE: Tool-Augmented Multimodal Clinical Reasoning Agents for Evidence-Grounded Decision-Making",
       "evidence_state": "observed",
       "identifiers": {
@@ -36587,6 +36795,33 @@
     },
     {
       "aliases": [],
+      "canonical_name": "RMC-6272, a selective third-generation bi-steric mTORC1 inhibitor, improves cardiac function in pressure overload-induced cardiac hypertrophy",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE311703",
+        "geo": "GSE311703"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE311703"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE311703"
+        ]
+      },
+      "observation_ids": [
+        "obs-337da64097679e490626"
+      ],
+      "record_id": "cbx-3a9d3d8598346d51",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Intensivkapazit\u00e4ten und COVID-19-Intensivbettenbelegung in Deutschland",
       "evidence_state": "observed",
       "identifiers": {
@@ -36817,6 +37052,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Sex-dependent effects of yohimbine and prior ethanol-induced flavor aversion learning on ethanol intake and cortisol levels",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1016/j.pbb.2026.174245"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1016/j.pbb.2026.174245"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25684935"
+        ]
+      },
+      "observation_ids": [
+        "obs-5f4f0e071f8043feb479"
+      ],
+      "record_id": "cbx-3acf831c49bdf4fc",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -40285,6 +40546,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Nanoscale spatial-omics via contrastive embedding of single-molecule localisation data",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1101/2025.10.07.679170"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1101/2025.10.07.679170"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.1101/2025.10.07.679170:2"
+        ]
+      },
+      "observation_ids": [
+        "obs-08535cade9ff95de2020"
+      ],
+      "record_id": "cbx-4058cd9a981be9d3",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "EDIT-B Consortium: An External Pan-European Validation of an Innovative Machine Learning-Based Test for Bipolar Disorder Diagnosis",
       "evidence_state": "observed",
       "identifiers": {
@@ -43281,6 +43568,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Digital inequality through local courts in Dominica: Evidence and Implications",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.83842/ww0m7p52"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.83842/ww0m7p52"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685039"
+        ]
+      },
+      "observation_ids": [
+        "obs-58dc53b89f5d54ab64a1"
+      ],
+      "record_id": "cbx-454ec5cd2267b39e",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -46284,6 +46597,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "MANGO goal-directed generation benchmark",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25685327"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25685327"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685327"
+        ]
+      },
+      "observation_ids": [
+        "obs-6c6b362e24d6fee86141"
+      ],
+      "record_id": "cbx-49b98a04bd174a06",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Degradable, Skin\u2010Conformal Nanocomposite\u2010Based Bioelectronic Patches for High\u2010Fidelity Electrophysiology and Gesture\u2010Controlled Robotics",
       "evidence_state": "observed",
       "identifiers": {
@@ -46905,6 +47244,33 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Single-cell RNA sequencing of human intestinal tissue in Crohn's disease and normal controls",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE361136",
+        "geo": "GSE361136"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE361136"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE361136"
+        ]
+      },
+      "observation_ids": [
+        "obs-f8acf91cb79d3be8438e"
+      ],
+      "record_id": "cbx-4b166bd347b36c2f",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
       ]
     },
     {
@@ -49608,6 +49974,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Microfibre release from cotton, polyester and other textiles in home washing and tumble drying: systematic review and meta-analysis",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25684645"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25684645"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25684645"
+        ]
+      },
+      "observation_ids": [
+        "obs-8ac74b278693940ae0a6"
+      ],
+      "record_id": "cbx-4f8677eccaa69d5f",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "STAC Catalogs for AHN and Beeldmateriaal Nederland",
       "evidence_state": "observed",
       "identifiers": {
@@ -50048,6 +50440,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Improving consumer trust in e-commerce for adolescent girls in Taiwan",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.83842/99he4584"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.83842/99he4584"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685373"
+        ]
+      },
+      "observation_ids": [
+        "obs-7d78dc897214d6df6230"
+      ],
+      "record_id": "cbx-508f05be80e7b675",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -55910,6 +56328,32 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Six Mirages in Clinical Trial Outcome Prediction: Evaluating Foundation Models, Large Language Models, and Human Genetics with TrialMirageBench",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25628333"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25628333"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7254463774"
+        ]
+      },
+      "observation_ids": [
+        "obs-19838e063fede501c9e2"
+      ],
+      "record_id": "cbx-59f86741a38578af",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
@@ -74154,6 +74598,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "DIGITAL UTILIZATION, SOCIAL SUPPORT, AND PHYSICAL ACTIVITY ENGAGEMENT OF HIGH SCHOOL STUDENTS",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25685438"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25685438"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685438"
+        ]
+      },
+      "observation_ids": [
+        "obs-61d342487dfa6bead65c"
+      ],
+      "record_id": "cbx-77f779916b6aa4de",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Endoluminal Vacuum Therapy to Prevent Anastomotic Leakage After Esophagectomy Due to Esophageal Cancer",
       "evidence_state": "observed",
       "identifiers": {
@@ -74544,6 +75014,33 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "SNIR-Net: Dual-level iterative refinement for motion correction in ultrafast power Doppler imaging.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1016/j.ultras.2026.108407",
+        "pmid": "43198344"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1016/j.ultras.2026.108407"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "pubmed:43198344"
+        ]
+      },
+      "observation_ids": [
+        "obs-d40d9590602a48a7f9ba"
+      ],
+      "record_id": "cbx-789b32700857fe33",
+      "record_type": "publication",
+      "sources": [
+        "pubmed"
       ]
     },
     {
@@ -78056,6 +78553,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Low-loss power converters in Lebanon: Challenges and Opportunities",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.83842/mfx86z34"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.83842/mfx86z34"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685046"
+        ]
+      },
+      "observation_ids": [
+        "obs-75ba26a9045ba6cca09d"
+      ],
+      "record_id": "cbx-7e7b38a8d1af184a",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -81836,6 +82359,32 @@
       "record_type": "publication",
       "sources": [
         "openalex"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Cross-Stream Self-Supervised Learning Inspired by Feature-Biased Visual Processing in the Brain",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.09.765087"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.09.765087"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.09.765087:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-471e3cad0a29c102a649"
+      ],
+      "record_id": "cbx-83e94446bcedbfe1",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
       ]
     },
     {
@@ -86776,6 +87325,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "The Independence of Prevention: Artificial Intelligence and the Duty to Act Before a Cause Is Settled",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25685085"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25685085"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685085"
+        ]
+      },
+      "observation_ids": [
+        "obs-76e0ee280edb3a959608"
+      ],
+      "record_id": "cbx-8afcfaac80487c5b",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Early warning signals for synchronization transitions from partial observations",
       "evidence_state": "observed",
       "identifiers": {
@@ -86878,6 +87453,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Sex-Related Associations Between Precuneus Volume and Subjective-Objective Memory Discrepancy in Amyloid-Positive Individuals",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.11.766001"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.11.766001"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.11.766001:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-857fb99dbe86d1f2f6ef"
+      ],
+      "record_id": "cbx-8b37cbebe8dc61e4",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
       ]
     },
     {
@@ -88774,6 +89375,32 @@
       ],
       "record_id": "cbx-8edf36d03df6b4b1",
       "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "The Division of Intellectual Authority: Artificial Intelligence and the Price of the Last Permission",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25685429"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25685429"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685429"
+        ]
+      },
+      "observation_ids": [
+        "obs-0f4b609b0e6665299e0e"
+      ],
+      "record_id": "cbx-8ee0b92c1568a4ad",
+      "record_type": "other",
       "sources": [
         "zenodo"
       ]
@@ -91506,6 +92133,32 @@
       "record_type": "publication",
       "sources": [
         "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Language use in border communities through local courts under Somalia Conditions",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.83842/dm2d4m90"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.83842/dm2d4m90"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685141"
+        ]
+      },
+      "observation_ids": [
+        "obs-eadc65c0d97c311df9c9"
+      ],
+      "record_id": "cbx-92ef48f26f6a6179",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -101739,6 +102392,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Pipeline leak detection in informal settlements and Vanuatu",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.83842/px4pg644"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.83842/px4pg644"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685616"
+        ]
+      },
+      "observation_ids": [
+        "obs-a57bdd561a38c98b4785"
+      ],
+      "record_id": "cbx-a250d665bac398bc",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "KO'ZI OJIZ BOSHLANG'ICH SINF O'QUVCHILARINING TA'LIMIY FAOLLIGINI OSHIRISHDA INTERFAOL METODLARNING O'RNI",
       "evidence_state": "observed",
       "identifiers": {
@@ -101892,6 +102571,32 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Behaviorally driven increased glutamatergic activity from lateral entorhinal cortex to hippocampus supports object and spatial memory recall",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.11.765712"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.11.765712"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.11.765712:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-d198f994192fa450f1ef"
+      ],
+      "record_id": "cbx-a28a389ea5c7a485",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
       ]
     },
     {
@@ -108142,6 +108847,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Active sensory exploration is a major driver of dopamine neuron activity",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2025.12.05.692548"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2025.12.05.692548"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2025.12.05.692548:2"
+        ]
+      },
+      "observation_ids": [
+        "obs-97877680c484168ddd38"
+      ],
+      "record_id": "cbx-abec8ba9596b2796",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Deep Learning-driven ECG Signal Interpretation for Predictive Cardiac Health Monitoring in Personalized Medical Care Systems",
       "evidence_state": "observed",
       "identifiers": {
@@ -114299,6 +115030,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Adaptation to postural perturbations under fatigue produces persistent changes in neuromuscular coordination",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.06.25.734469"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.06.25.734469"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.06.25.734469:3"
+        ]
+      },
+      "observation_ids": [
+        "obs-a6ebfb19e043a7a9f05b"
+      ],
+      "record_id": "cbx-b7a815fe7d0deceb",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Measurement Controls for Comparing Adaptation Policies on Commercial Clouds: Supplementary Data",
       "evidence_state": "observed",
       "identifiers": {
@@ -117279,6 +118036,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "MacroEconometricModels.jl",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25685062"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25685062"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685062"
+        ]
+      },
+      "observation_ids": [
+        "obs-7347e88336e5326a7a15"
+      ],
+      "record_id": "cbx-bd2e5c395cfdfb06",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
       ]
     },
     {
@@ -120374,6 +121157,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Drought-tolerant cropping for cross-border traders in Kyrgyzstan: Analysis and Recommendations",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.83842/xgktzk70"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.83842/xgktzk70"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685350"
+        ]
+      },
+      "observation_ids": [
+        "obs-40ebfc6948185fb0a629"
+      ],
+      "record_id": "cbx-c227742834f7f458",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "An Advanced Short-Term Load Forecasting Framework Based on LSTM and GRU Neural Networks",
       "evidence_state": "observed",
       "identifiers": {
@@ -122840,6 +123649,7 @@
     },
     {
       "aliases": [
+        "Whole genome sequencing of Salmonella enterica : Food",
         "Whole genome Illumina MiSeq sequence of Salmonella enterica"
       ],
       "canonical_name": "Salmonella enterica",
@@ -122852,23 +123662,26 @@
           "sra": [
             "SRA2589228",
             "SRA2604524",
-            "SRA2612237"
+            "SRA2612237",
+            "SRA2630130"
           ]
         },
         "identity_basis": {
           "identifier_type": "bioproject",
           "identifier_value": "PRJNA292661"
         },
-        "observation_count": 3,
+        "observation_count": 4,
         "source_record_ids": [
           "sra:SRA2589228",
           "sra:SRA2604524",
-          "sra:SRA2612237"
+          "sra:SRA2612237",
+          "sra:SRA2630130"
         ]
       },
       "observation_ids": [
         "obs-61792c30b30338134aab",
         "obs-b83d68c3153894af8226",
+        "obs-ce7bf24e5a01aa90ce5b",
         "obs-fd278fd49259f4145735"
       ],
       "record_id": "cbx-c5a25262d5e7c08a",
@@ -129928,14 +130741,15 @@
             "SRA2604538",
             "SRA2612545",
             "SRA2616337",
-            "SRA2618858"
+            "SRA2618858",
+            "SRA2630129"
           ]
         },
         "identity_basis": {
           "identifier_type": "bioproject",
           "identifier_value": "PRJNA292663"
         },
-        "observation_count": 10,
+        "observation_count": 11,
         "source_record_ids": [
           "sra:SRA2572298",
           "sra:SRA2576809",
@@ -129946,7 +130760,8 @@
           "sra:SRA2604538",
           "sra:SRA2612545",
           "sra:SRA2616337",
-          "sra:SRA2618858"
+          "sra:SRA2618858",
+          "sra:SRA2630129"
         ]
       },
       "observation_ids": [
@@ -129956,6 +130771,7 @@
         "obs-20cdc6a29275df960946",
         "obs-6b91bc3bcd84e34ee6aa",
         "obs-846b98f74155dcc98281",
+        "obs-933f73eaa0f9e3504636",
         "obs-ab61d1e2b74b8fcad98e",
         "obs-ad8c6537a74ae022a151",
         "obs-ca4bf3291550b817186d",
@@ -131460,6 +132276,32 @@
       ],
       "record_id": "cbx-d42dad7836da0d40",
       "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "LexViz: A Provenance-Tagged Toolkit for Reproducible Figures in Public Administration and Legal Research (v0.2.0)",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25684383"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25684383"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25684383"
+        ]
+      },
+      "observation_ids": [
+        "obs-5566cd08a9e1158368b8"
+      ],
+      "record_id": "cbx-d437b7fbdcea97e9",
+      "record_type": "other",
       "sources": [
         "zenodo"
       ]
@@ -139060,6 +139902,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "How many large language models does title-abstract screening need? Theory, two replications and an evaluation at real prevalence",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.25.26369001"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.25.26369001"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.11.25.26369001:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-9b47ec0d5f1e75efc993"
+      ],
+      "record_id": "cbx-dfb5a4b4cf5f0244",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "PET Study of Repeated ASN51 in Healthy Volunteers",
       "evidence_state": "observed",
       "identifiers": {
@@ -139134,6 +140002,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Conditional normative modeling of whole-body FDG PET/CT: inter-organ relationships outperform reference-region normalization for label-free detection of lesion-bearing organs",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.25.26369006"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.25.26369006"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "medrxiv:10.64898/2026.11.25.26369006:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-ed2230626172a38cc87e"
+      ],
+      "record_id": "cbx-e0071ff72c0b7229",
+      "record_type": "publication",
+      "sources": [
+        "medrxiv"
       ]
     },
     {
@@ -141474,6 +142368,33 @@
     },
     {
       "aliases": [],
+      "canonical_name": "The emerging role of artificial intelligence in cardiac transplantation.",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.1097/mot.0000000000001326",
+        "pmid": "43242701"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.1097/mot.0000000000001326"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "pubmed:43242701"
+        ]
+      },
+      "observation_ids": [
+        "obs-62d950c10b67c59e80b0"
+      ],
+      "record_id": "cbx-e40d39effd5a6278",
+      "record_type": "publication",
+      "sources": [
+        "pubmed"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Operativni sustavi i ra\u010dunalne mre\u017ee - Linux u primjeni",
       "evidence_state": "observed",
       "identifiers": {
@@ -142751,6 +143672,33 @@
       "record_type": "other",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Differential molecular response to ischemia of the inferior and anterior subventricular zone of the adult monkey forebrain",
+      "evidence_state": "observed",
+      "identifiers": {
+        "accession": "GSE324403",
+        "geo": "GSE324403"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "geo",
+          "identifier_value": "GSE324403"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "geo:GSE324403"
+        ]
+      },
+      "observation_ids": [
+        "obs-9d39a0b704c8114fe103"
+      ],
+      "record_id": "cbx-e5eb0fc7a2bbc01d",
+      "record_type": "dataset",
+      "sources": [
+        "geo"
       ]
     },
     {
@@ -144529,6 +145477,32 @@
         "obs-9f368c12649f4ec559c1"
       ],
       "record_id": "cbx-e9136b2278a9b735",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "SRN Report Archive: Corporate Annual and Sustainability Reports",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25685094"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25685094"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685094"
+        ]
+      },
+      "observation_ids": [
+        "obs-1876798d9c90aaa811ed"
+      ],
+      "record_id": "cbx-e91c621f855eebe3",
       "record_type": "dataset",
       "sources": [
         "zenodo"
@@ -146620,6 +147594,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Naturalistic Mathematics VI: Resistance, Information, and Holographic Geometry \u2014 Kirchhoff\u2013Kron Relaxation, Machine-Checked Cut Uncrossing, Dynamic Admittance Reconstruction, and Hyperbolic Scaling",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25685311"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25685311"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25685311"
+        ]
+      },
+      "observation_ids": [
+        "obs-051439dced8dca93024d"
+      ],
+      "record_id": "cbx-ed65702d5f41865b",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "aztec-whistle-lbm: 3D lattice Boltzmann simulation of an Aztec skull whistle",
       "evidence_state": "observed",
       "identifiers": {
@@ -147900,6 +148900,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Understanding robustness and enabling remediation of neuroimaging-based deep neural networks for digital security: Semantic segmentation of brain tumors as illustrative study",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.10.765546"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.10.765546"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.10.765546:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-a140275b238ecc2e5a09"
+      ],
+      "record_id": "cbx-ef41f22a8152fcf8",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "OpenBench GCOS monthly lake surface water temperature at 0.25\u00b0 (1995\u20132023)",
       "evidence_state": "observed",
       "identifiers": {
@@ -148079,6 +149105,32 @@
       "record_type": "dataset",
       "sources": [
         "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "AI-Enabled Decision Support in Healthcare Information Systems: A Focused Systematic Review and Research Agenda",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.63158/journalisi.v8i6.2006"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.63158/journalisi.v8i6.2006"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "openalex:W7254573557"
+        ]
+      },
+      "observation_ids": [
+        "obs-1406b299904d42f821c3"
+      ],
+      "record_id": "cbx-ef7b2e12057ac5ba",
+      "record_type": "publication",
+      "sources": [
+        "openalex"
       ]
     },
     {
@@ -154107,6 +155159,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Metriqa \u2013 Scientific Image Analysis",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25544152"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25544152"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25544152"
+        ]
+      },
+      "observation_ids": [
+        "obs-acf2a1890eafb5a9c36a"
+      ],
+      "record_id": "cbx-f85c485650447968",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Cxcr2 deficiency reshapes the bone marrow transcriptome and is associated with impaired bone homeostasis in adult male mice",
       "evidence_state": "observed",
       "identifiers": {
@@ -154917,6 +155995,32 @@
       "record_type": "other",
       "sources": [
         "clinicaltrials"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "A Deep Learning Model for Quantifying and Mapping Human Spiral Ganglion Neurons (SGNs): The SGN Base Model",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.64898/2026.11.10.765481"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.64898/2026.11.10.765481"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "biorxiv:10.64898/2026.11.10.765481:1"
+        ]
+      },
+      "observation_ids": [
+        "obs-62b05d6ca2166415f7c3"
+      ],
+      "record_id": "cbx-f9ef588501e12b3b",
+      "record_type": "publication",
+      "sources": [
+        "biorxiv"
       ]
     },
     {
@@ -156786,6 +157890,32 @@
     },
     {
       "aliases": [],
+      "canonical_name": "Analysis code for \"How sampling methods and primer choice shape the recovery of plant-associated arthropod diversity in eDNA surveys of Hawaiian wet forests\"",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25614733"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25614733"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25614733"
+        ]
+      },
+      "observation_ids": [
+        "obs-0fb73697f1d9971b86f2"
+      ],
+      "record_id": "cbx-fceb1ca590412e58",
+      "record_type": "other",
+      "sources": [
+        "zenodo"
+      ]
+    },
+    {
+      "aliases": [],
       "canonical_name": "Increased striato-striatal coupling parallels cortico-cortical disruption one week after ischemic stroke",
       "evidence_state": "observed",
       "identifiers": {
@@ -157697,6 +158827,32 @@
       "record_type": "dataset",
       "sources": [
         "sra"
+      ]
+    },
+    {
+      "aliases": [],
+      "canonical_name": "The Nature of Light - Dataset and Reproduction",
+      "evidence_state": "observed",
+      "identifiers": {
+        "doi": "10.5281/zenodo.25615242"
+      },
+      "metadata": {
+        "identity_basis": {
+          "identifier_type": "doi",
+          "identifier_value": "10.5281/zenodo.25615242"
+        },
+        "observation_count": 1,
+        "source_record_ids": [
+          "zenodo:25615242"
+        ]
+      },
+      "observation_ids": [
+        "obs-d20bcdae4143fc33c578"
+      ],
+      "record_id": "cbx-fe43fd39ba48bd60",
+      "record_type": "dataset",
+      "sources": [
+        "zenodo"
       ]
     },
     {
